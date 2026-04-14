@@ -1,0 +1,1881 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Medicine Paper 1 – RGHS MBBS Answer Guide</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,300&family=JetBrains+Mono:wght@400;600&display=swap');
+
+  :root {
+    --red: #C0392B; --red-light: #FADBD8; --red-dark: #7B241C;
+    --navy: #1A2540; --navy-mid: #2C3E6E; --navy-light: #EAF0FB;
+    --gold: #C9A84C; --gold-light: #FDF6E3;
+    --teal: #0E7C6E; --teal-light: #E0F4F1;
+    --purple: #6C3483; --purple-light: #F4ECF7;
+    --orange: #CA6F1E; --orange-light: #FEF9E7;
+    --ink: #1a1a2e; --ink-mid: #3d3d5c; --ink-light: #7f7fa0;
+    --bg: #FAFAF8; --bg-warm: #F7F4EE;
+    --border: #E8E4DC;
+    --shadow: 0 2px 16px rgba(26,37,64,0.09);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Source Serif 4', Georgia, serif;
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  /* HEADER */
+  .masthead {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
+    color: #fff;
+    padding: 3rem 2rem 2.5rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .masthead::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+  .masthead-badge {
+    display: inline-block;
+    background: rgba(201,168,76,0.2);
+    border: 1px solid rgba(201,168,76,0.5);
+    color: var(--gold);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    padding: 4px 14px;
+    border-radius: 20px;
+    margin-bottom: 1rem;
+  }
+  .masthead h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.4rem;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.5rem;
+    color: #fff;
+  }
+  .masthead p { color: rgba(255,255,255,0.7); font-size: 14px; font-style: italic; }
+
+  /* NAV */
+  .toc {
+    background: var(--bg-warm);
+    border-bottom: 2px solid var(--border);
+    padding: 1.5rem 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    justify-content: center;
+  }
+  .toc a {
+    display: inline-block;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 600;
+    text-decoration: none;
+    letter-spacing: 0.03em;
+    transition: all 0.2s;
+  }
+  .toc a:hover { transform: translateY(-1px); box-shadow: 0 3px 10px rgba(0,0,0,0.15); }
+  .toc-cvs    { background: var(--red-light); color: var(--red-dark); border: 1px solid #f5b7b1; }
+  .toc-git    { background: var(--teal-light); color: var(--teal); border: 1px solid #a9dfbf; }
+  .toc-endo   { background: var(--gold-light); color: var(--orange); border: 1px solid #f9e79f; }
+  .toc-rheum  { background: var(--purple-light); color: var(--purple); border: 1px solid #d7bde2; }
+  .toc-htn    { background: var(--navy-light); color: var(--navy-mid); border: 1px solid #aed6f1; }
+  .toc-pois   { background: #f2f2f2; color: #444; border: 1px solid #ccc; }
+  .toc-nutr   { background: #e8f8f5; color: #1a7a6e; border: 1px solid #a3e4d7; }
+  .toc-elec   { background: #fef5e7; color: #9a6314; border: 1px solid #f9e79f; }
+
+  /* MAIN */
+  .container { max-width: 900px; margin: 0 auto; padding: 2rem 1.5rem; }
+
+  /* UNIT HEADER */
+  .unit {
+    margin: 3rem 0 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 3px solid;
+  }
+  .unit-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+  }
+  .unit h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.9rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+  .unit-cvs    { border-color: var(--red);   }
+  .unit-cvs    .unit-label, .unit-cvs h2 { color: var(--red); }
+  .unit-git    { border-color: var(--teal);  }
+  .unit-git    .unit-label, .unit-git h2 { color: var(--teal); }
+  .unit-endo   { border-color: var(--gold);  }
+  .unit-endo   .unit-label, .unit-endo h2 { color: var(--orange); }
+  .unit-rheum  { border-color: var(--purple);}
+  .unit-rheum  .unit-label, .unit-rheum h2 { color: var(--purple); }
+  .unit-htn    { border-color: var(--navy);  }
+  .unit-htn    .unit-label, .unit-htn h2 { color: var(--navy-mid); }
+  .unit-pois   { border-color: #555;         }
+  .unit-pois   .unit-label, .unit-pois h2 { color: #333; }
+  .unit-nutr   { border-color: #1a7a6e;      }
+  .unit-nutr   .unit-label, .unit-nutr h2 { color: #1a7a6e; }
+  .unit-elec   { border-color: var(--orange);}
+  .unit-elec   .unit-label, .unit-elec h2 { color: var(--orange); }
+
+  /* QUESTION CARD */
+  .qcard {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    margin-bottom: 2rem;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .qcard-header {
+    padding: 1rem 1.5rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    cursor: pointer;
+    user-select: none;
+  }
+  .q-badge {
+    flex-shrink: 0;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    font-weight: 600;
+    padding: 3px 9px;
+    border-radius: 12px;
+    letter-spacing: 0.05em;
+    margin-top: 3px;
+  }
+  .badge-long  { background: var(--red-light); color: var(--red-dark); }
+  .badge-short { background: var(--navy-light); color: var(--navy-mid); }
+  .badge-vhigh { background: #FFF3CD; color: #856404; }
+
+  .qcard-header h3 {
+    font-family: 'Source Serif 4', serif;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--ink);
+    flex: 1;
+  }
+  .qcard-toggle {
+    flex-shrink: 0;
+    width: 24px; height: 24px;
+    border-radius: 50%;
+    background: var(--bg-warm);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 14px;
+    color: var(--ink-light);
+    transition: transform 0.3s;
+    margin-top: 2px;
+  }
+  .qcard.open .qcard-toggle { transform: rotate(180deg); }
+
+  .qcard-body {
+    display: none;
+    padding: 0 1.5rem 1.5rem;
+    border-top: 1px solid var(--border);
+  }
+  .qcard.open .qcard-body { display: block; }
+
+  /* ANSWER ELEMENTS */
+  .ans-def {
+    background: var(--gold-light);
+    border-left: 4px solid var(--gold);
+    padding: 0.8rem 1rem;
+    border-radius: 0 6px 6px 0;
+    margin: 1rem 0;
+    font-size: 14px;
+    line-height: 1.7;
+  }
+  .ans-def strong { color: var(--orange); }
+
+  .ans-box {
+    background: var(--bg-warm);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1rem 1.2rem;
+    margin: 1rem 0;
+  }
+
+  h4 {
+    font-family: 'Source Serif 4', serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--ink-mid);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin: 1.2rem 0 0.5rem;
+    padding-bottom: 3px;
+    border-bottom: 1px dashed var(--border);
+  }
+  h4:first-child { margin-top: 0.8rem; }
+
+  ul, ol { padding-left: 1.4rem; margin: 0.4rem 0 0.8rem; }
+  li { margin: 0.3rem 0; font-size: 14px; line-height: 1.65; }
+  li strong { color: var(--ink); }
+
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin: 1rem 0;
+  }
+  .col-box {
+    background: var(--bg-warm);
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 0.8rem 1rem;
+  }
+  .col-box h5 {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+    color: var(--ink-mid);
+  }
+
+  .keyword {
+    display: inline-block;
+    background: var(--navy-light);
+    color: var(--navy-mid);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin: 2px;
+  }
+
+  .flowchart {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1rem;
+    margin: 1rem 0;
+    font-size: 13px;
+    font-family: 'JetBrains Mono', monospace;
+    text-align: center;
+    line-height: 2.2;
+    color: var(--ink-mid);
+  }
+  .flow-arrow { color: var(--red); font-weight: bold; }
+  .flow-box {
+    display: inline-block;
+    background: var(--navy-light);
+    color: var(--navy-mid);
+    border: 1px solid #aed6f1;
+    border-radius: 6px;
+    padding: 2px 12px;
+    font-weight: 600;
+  }
+  .flow-box.red { background: var(--red-light); color: var(--red-dark); border-color: #f5b7b1; }
+  .flow-box.teal { background: var(--teal-light); color: var(--teal); border-color: #a9dfbf; }
+  .flow-box.gold { background: var(--gold-light); color: var(--orange); border-color: #f9e79f; }
+
+  .scoring-tip {
+    background: #E8F8F5;
+    border-left: 3px solid var(--teal);
+    padding: 0.6rem 1rem;
+    border-radius: 0 6px 6px 0;
+    font-size: 13px;
+    margin: 0.8rem 0;
+    color: var(--teal);
+  }
+  .scoring-tip::before { content: "⭐ Scoring tip: "; font-weight: 600; }
+
+  .drug-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    margin: 0.8rem 0;
+  }
+  .drug-table th {
+    background: var(--navy);
+    color: #fff;
+    padding: 6px 12px;
+    text-align: left;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.05em;
+  }
+  .drug-table td {
+    padding: 6px 12px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  .drug-table tr:nth-child(even) td { background: var(--bg-warm); }
+
+  .highlight-row { background: #FFF3CD !important; font-weight: 600; }
+
+  @media (max-width: 600px) {
+    .masthead h1 { font-size: 1.7rem; }
+    .two-col { grid-template-columns: 1fr; }
+    .container { padding: 1rem; }
+  }
+</style>
+</head>
+<body>
+
+<div class="masthead">
+  <div class="masthead-badge">RGHS MBBS · Medicine Paper 1</div>
+  <h1>Complete Answer Guide</h1>
+  <p>Structured, examiner-oriented answers — aligned with Harrison's &amp; Davidson's</p>
+</div>
+
+<div class="toc">
+  <a href="#cvs" class="toc-cvs">❤ Cardiology</a>
+  <a href="#git" class="toc-git">🍽 Gastroenterology</a>
+  <a href="#endo" class="toc-endo">🧬 Endocrinology</a>
+  <a href="#rheum" class="toc-rheum">🛡 Rheumatology</a>
+  <a href="#htn" class="toc-htn">⚡ Hypertension</a>
+  <a href="#pois" class="toc-pois">☠ Poisoning</a>
+  <a href="#nutr" class="toc-nutr">🌿 Nutrition</a>
+  <a href="#elec" class="toc-elec">⚖ Electrolytes</a>
+</div>
+
+<div class="container">
+
+<!-- ============================================================ -->
+<!-- UNIT 1: CARDIOLOGY -->
+<!-- ============================================================ -->
+<div id="cvs" class="unit unit-cvs">
+  <div class="unit-label">Unit 1 — Very High Yield</div>
+  <h2>Cardiology (CVS)</h2>
+</div>
+
+<!-- Q1: CHF -->
+<div class="qcard open">
+  <div class="qcard-header" onclick="toggle(this)">
+    <span class="q-badge badge-long">LONG ESSAY</span>
+    <h3>Describe aetiology, pathogenesis, clinical features, investigations and management of Congestive Heart Failure (CHF) — 6× repeated</h3>
+    <div class="qcard-toggle">▼</div>
+  </div>
+  <div class="qcard-body">
+
+    <div class="ans-def">
+      <strong>Definition:</strong> CHF is a clinical syndrome in which the heart fails to pump sufficient blood to meet the metabolic demands of the body, or does so only at the cost of elevated filling pressures. (Harrison's 20e)
+    </div>
+
+    <h4>Classification (NYHA)</h4>
+    <table class="drug-table">
+      <tr><th>Class</th><th>Symptoms</th></tr>
+      <tr><td>I</td><td>No limitation; ordinary activity causes no symptoms</td></tr>
+      <tr><td>II</td><td>Slight limitation; comfortable at rest; ordinary exertion causes symptoms</td></tr>
+      <tr><td>III</td><td>Marked limitation; comfortable at rest; less than ordinary activity causes symptoms</td></tr>
+      <tr><td>IV</td><td>Symptoms at rest; unable to carry any activity without discomfort</td></tr>
+    </table>
+
+    <h4>Aetiology</h4>
+    <div class="two-col">
+      <div class="col-box">
+        <h5>Systolic (HFrEF) — EF &lt;40%</h5>
+        <ul>
+          <li>Ischemic heart disease (MC cause)</li>
+          <li>Dilated cardiomyopathy</li>
+          <li>Myocarditis</li>
+          <li>Chronic alcohol abuse</li>
+        </ul>
+      </div>
+      <div class="col-box">
+        <h5>Diastolic (HFpEF) — EF ≥50%</h5>
+        <ul>
+          <li>Hypertension (MC cause)</li>
+          <li>Diabetes mellitus</li>
+          <li>Hypertrophic cardiomyopathy</li>
+          <li>Restrictive cardiomyopathy</li>
+        </ul>
+      </div>
+    </div>
+    <p style="font-size:13px; margin: 0.3rem 0 0.8rem;"><strong>Precipitating factors (FAILURE mnemonic):</strong> Forgetting meds, Arrhythmia, Ischemia/Infection, Lifestyle (salt/fluid excess), Uremia, Renal failure, Embolism/Endocarditis</p>
+
+    <h4>Pathogenesis</h4>
+    <div class="flowchart">
+      <div><span class="flow-box red">Decreased Cardiac Output</span></div>
+      <div class="flow-arrow">↓</div>
+      <div><span class="flow-box">Baroreceptor activation → SNS + RAAS activation</span></div>
+      <div class="flow-arrow">↓</div>
+      <div><span class="flow-box gold">↑ Aldosterone → Na &amp; Water retention → ↑ Preload</span></div>
+      <div class="flow-arrow">↓</div>
+      <div><span class="flow-box red">Ventricular remodeling → Further ↓ EF → Vicious cycle</span></div>
+    </div>
+    <p style="font-size:13px; margin-top:-0.5rem;"><strong>Compensatory mechanisms:</strong> (1) Frank-Starling mechanism — increased preload → increased SV; (2) Cardiac hypertrophy — ↑ wall thickness; (3) Sympathetic activation — ↑ HR and contractility; (4) RAAS activation</p>
+
+    <h4>Clinical Features</h4>
+    <div class="two-col">
+      <div class="col-box">
+        <h5>Left Heart Failure</h5>
+        <ul>
+          <li>Dyspnoea on exertion</li>
+          <li>Orthopnoea (SOB on lying flat)</li>
+          <li>Paroxysmal nocturnal dyspnoea (PND)</li>
+          <li>Bibasal crepitations</li>
+          <li>S3 gallop rhythm</li>
+          <li>Tachycardia</li>
+          <li>Pulsus alternans</li>
+        </ul>
+      </div>
+      <div class="col-box">
+        <h5>Right Heart Failure</h5>
+        <ul>
+          <li>Raised JVP (≥4 cm above sternal angle)</li>
+          <li>Bilateral pitting pedal oedema</li>
+          <li>Tender hepatomegaly</li>
+          <li>Ascites</li>
+          <li>Anasarca (severe)</li>
+          <li>Hepatojugular reflux positive</li>
+        </ul>
+      </div>
+    </div>
+
+    <h4>Investigations</h4>
+    <ul>
+      <li><strong>ECG:</strong> LVH, AF, Q waves, LBBB</li>
+      <li><strong>CXR:</strong> Cardiomegaly (CTR &gt;0.5), upper lobe venous diversion, Kerley B lines, pulmonary oedema</li>
+      <li><strong>Echocardiography:</strong> Gold standard — EF, wall motion abnormality, valvular disease</li>
+      <li><strong>BNP/NT-proBNP:</strong> Elevated; BNP &gt;100 pg/mL highly sensitive; used for diagnosis and monitoring</li>
+      <li><strong>CBC, RFT, LFT, TFT</strong> — to identify precipitating causes</li>
+      <li><strong>Serum electrolytes</strong> — hyponatraemia is a poor prognostic sign</li>
+    </ul>
+
+    <h4>Management</h4>
+    <div class="scoring-tip">Always mention the 4 pillars: Non-pharmacological, Diuretics, Neurohormonal blockade, Device therapy</div>
+
+    <p><strong>A. Non-pharmacological:</strong> Salt restriction (&lt;2g/day), fluid restriction (1–1.5 L/day), daily weight monitoring, smoking cessation, treat precipitating cause</p>
+
+    <p style="margin-top:0.8rem;"><strong>B. Pharmacological (Disease-modifying):</strong></p>
+    <table class="drug-table">
+      <tr><th>Drug Class</th><th>Drug</th><th>Mechanism/Benefit</th></tr>
+      <tr class="highlight-row"><td>ACE Inhibitor</td><td>Enalapril, Ramipril</td><td>↓ Afterload, ↓ remodeling, ↓ mortality</td></tr>
+      <tr class="highlight-row"><td>Beta-blocker</td><td>Carvedilol, Metoprolol, Bisoprolol</td><td>↓ SNS, ↓ HR, ↓ mortality — start low after stabilisation</td></tr>
+      <tr class="highlight-row"><td>Aldosterone antagonist</td><td>Spironolactone, Eplerenone</td><td>Anti-fibrotic, ↓ K+ loss, ↓ mortality</td></tr>
+      <tr><td>ARNi (ARNI)</td><td>Sacubitril/Valsartan</td><td>Supersedes ACEi in stable HFrEF — ↓↓ mortality (PARADIGM-HF)</td></tr>
+      <tr><td>SGLT2 inhibitor</td><td>Dapagliflozin, Empagliflozin</td><td>↓ hospitalisation and CV death (DAPA-HF)</td></tr>
+      <tr><td>Diuretics (symptom relief)</td><td>Furosemide (loop) + Thiazide</td><td>↓ preload, symptom relief (not mortality benefit alone)</td></tr>
+      <tr><td>Digoxin</td><td>Digoxin 0.125–0.25 mg/day</td><td>↑ contractility; use in AF + HF</td></tr>
+    </table>
+
+    <p><strong>C. Device therapy:</strong> ICD if EF &lt;35% (SCD prevention); CRT if LBBB + EF &lt;35%; LV assist device; Heart transplant (end-stage)</p>
+    <p style="font-size:13px; margin-top:0.5rem;"><strong>Acute pulmonary oedema emergency:</strong> Sit upright, O₂, IV furosemide, IV morphine (with caution), nitrates IV/SL, CPAP/NIV, inotropes if cardiogenic shock</p>
+  </div>
+</div>
+
+<!-- Q2: Infective Endocarditis -->
+<div class="qcard">
+  <div class="qcard-header" onclick="toggle(this)">
+    <span class="q-badge badge-long">LONG ESSAY</span>
+    <h3>Discuss aetiopathogenesis, clinical features, investigations and treatment of Infective Endocarditis (IE) — 4× repeated</h3>
+    <div class="qcard-toggle">▼</div>
+  </div>
+  <div class="qcard-body">
+    <div class="ans-def">
+      <strong>Definition:</strong> Infective endocarditis is an infection of the endocardium, most commonly involving heart valves, caused by micro-organisms lodging on disrupted endothelium and forming vegetations.
+    </div>
+    <h4>Classification</h4>
+    <ul>
+      <li><strong>Acute IE:</strong> Virulent organisms (S. aureus); rapid destruction; native valves; fever &gt;2 weeks</li>
+      <li><strong>Subacute IE (SBE):</strong> Less virulent (S. viridans); pre-existing valve disease; insidious onset</li>
+      <li><strong>Native valve / Prosthetic valve / IV drug user IE</strong></li>
+    </ul>
+
+    <h4>Aetiology</h4>
+    <ul>
+      <li><strong>Native valve:</strong> Streptococcus viridans (MC), S. aureus (MC in acute), Enterococci</li>
+      <li><strong>Prosthetic valve (early &lt;60 days):</strong> S. epidermidis, S. aureus</li>
+      <li><strong>IV drug users:</strong> S. aureus (right-sided, tricuspid valve)</li>
+      <li><strong>HACEK organisms:</strong> Haemophilus, Actinobacillus, Cardiobacterium, Eikenella, Kingella</li>
+    </ul>
+
+    <h4>Pathogenesis</h4>
+    <div class="flowchart">
+      <span class="flow-box">Damaged endothelium (turbulent flow, rheumatic)</span>
+      <span class="flow-arrow"> → </span>
+      <span class="flow-box teal">Platelet-fibrin thrombus</span>
+      <span class="flow-arrow"> → </span>
+      <span class="flow-box red">Bacteraemia seeds thrombus</span>
+      <span class="flow-arrow"> → </span>
+      <span class="flow-box gold">Vegetation formation</span>
+    </div>
+
+    <h4>Clinical Features</h4>
+    <div class="two-col">
+      <div class="col-box">
+        <h5>General</h5>
+        <ul>
+          <li>Prolonged fever, night sweats, malaise</li>
+          <li>Anorexia, weight loss</li>
+          <li>Changing murmur (new regurgitation)</li>
+          <li>Splenomegaly</li>
+        </ul>
+      </div>
+      <div class="col-box">
+        <h5>Embolic / Immunological Phenomena</h5>
+        <ul>
+          <li>Osler's nodes — tender nodules on finger pads</li>
+          <li>Janeway lesions — painless on palms/soles</li>
+          <li>Roth spots — oval retinal haemorrhages</li>
+          <li>Splinter haemorrhages (subungual)</li>
+          <li>Clubbing (chronic)</li>
+          <li>Petechiae</li>
+        </ul>
+      </div>
+    </div>
+    <ul>
+      <li><strong>Embolic complications:</strong> Stroke, renal infarction, mesenteric ischaemia, mycotic aneurysm</li>
+    </ul>
+
+    <h4>Investigations</h4>
+    <ul>
+      <li><strong>Blood cultures:</strong> 3 sets from different sites before antibiotics — CORNERSTONE of diagnosis</li>
+      <li><strong>Echocardiography (TTE/TOE):</strong> TOE more sensitive; shows vegetations &gt;2 mm; TOE mandatory for prosthetic valve</li>
+      <li><strong>CBC:</strong> Normocytic anaemia, leucocytosis, ↑ ESR/CRP</li>
+      <li><strong>Urinalysis:</strong> Microscopic haematuria, proteinuria (immune complex GN)</li>
+      <li><strong>RF, ANA, complement levels:</strong> Immunological markers</li>
+    </ul>
+
+    <div class="ans-box">
+      <strong>Duke's Criteria (Modified):</strong><br>
+      <em>Definite IE:</em> 2 major OR 1 major + 3 minor OR 5 minor criteria<br>
+      <strong>Major:</strong> (1) Positive blood cultures (typical organisms × 2, or persistent); (2) Endocardial involvement on echo (vegetation/abscess/new regurgitation)<br>
+      <strong>Minor:</strong> Predisposing condition, fever &gt;38°C, vascular phenomena, immunological phenomena, microbiological evidence not meeting major criteria
+    </div>
+
+    <h4>Treatment</h4>
+    <ul>
+      <li><strong>Native valve streptococcal:</strong> Penicillin G 12–18 MU/day IV for 4 weeks ± Gentamicin for first 2 weeks</li>
+      <li><strong>Staphylococcal (native valve):</strong> Flucloxacillin 2g IV 4-hourly × 4–6 weeks; MRSA: Vancomycin</li>
+      <li><strong>Enterococcal:</strong> Ampicillin + Gentamicin × 4–6 weeks</li>
+      <li><strong>Culture-negative:</strong> Ampicillin + Gentamicin + Rifampicin</li>
+    </ul>
+    <p><strong>Surgical indications (remember CHF-EAR):</strong> CHF due to valve dysfunction, Heart block/abscess, Failure of antibiotics, Emboli ≥2 episodes, Aortic/mitral involvement with large vegetation, Resistant organisms (fungi)</p>
+    <p><strong>Prophylaxis:</strong> Amoxicillin 2g oral 30–60 min before dental procedures in high-risk patients</p>
+  </div>
+</div>
+
+<!-- Q3: Rheumatic Fever + Mitral Stenosis -->
+<div class="qcard">
+  <div class="qcard-header" onclick="toggle(this)">
+    <span class="q-badge badge-long">LONG ESSAY</span>
+    <h3>Discuss etiology, clinical features and management of Rheumatic Fever; Aetiology, clinical features, management and complications of Mitral Stenosis — 4× repeated</h3>
+    <div class="qcard-toggle">▼</div>
+  </div>
+  <div class="qcard-body">
+    <div class="ans-def"><strong>Rheumatic Fever:</strong> An acute inflammatory disease following Group A Streptococcal (GAS) pharyngitis, mediated by molecular mimicry, characterised by pancarditis, polyarthritis and other systemic features.</div>
+
+    <h4>Aetiology</h4>
+    <ul>
+      <li>Group A β-haemolytic Streptococcus (Streptococcus pyogenes) — throat infection, never skin infection</li>
+      <li>Occurs 2–4 weeks after streptococcal pharyngitis</li>
+      <li>Age: 5–15 years; peak in tropical countries</li>
+    </ul>
+
+    <h4>Pathogenesis (Molecular Mimicry)</h4>
+    <p style="font-size:14px;">Anti-streptococcal antibodies (anti-M protein) cross-react with cardiac antigens (myosin, laminin, collagen) → autoimmune damage → Aschoff bodies (pathognomonic granulomas) in myocardium</p>
+
+    <h4>Modified Jones Criteria (2015 — High-Risk Populations)</h4>
+    <div class="ans-box">
+      <strong>Major Criteria (JONES):</strong>
+      <ul>
+        <li><strong>J</strong>oints — Migratory polyarthritis (MC feature, 75%)</li>
+        <li><strong>O</strong> — (Carditis) — Pancarditis; pathological murmur, pericarditis, CCF</li>
+        <li><strong>N</strong>odules — Subcutaneous nodules (painless, over bony prominences)</li>
+        <li><strong>E</strong>rythema marginatum (skin)</li>
+        <li><strong>S</strong>ydenham's chorea (involuntary, purposeless movements)</li>
+      </ul>
+      <strong>Minor Criteria:</strong> Fever, ↑ ESR/CRP, prolonged PR interval, arthralgia (if arthritis not used as major)<br>
+      <strong>Evidence of preceding GAS:</strong> +ve throat culture / ASO titre ≥200 IU/mL / Rapid antigen test<br>
+      <strong>Diagnosis:</strong> 2 major OR 1 major + 2 minor criteria + evidence of GAS infection
+    </div>
+
+    <h4>Management of Acute RF</h4>
+    <ul>
+      <li><strong>Bed rest:</strong> Until inflammation subsides (ESR normalises)</li>
+      <li><strong>Eradicate GAS:</strong> Benzathine Penicillin G 1.2 MU IM single dose (or PenV oral × 10 days)</li>
+      <li><strong>Arthritis/Fever:</strong> Aspirin 75–100 mg/kg/day in 4 divided doses × 2 weeks, then taper</li>
+      <li><strong>Carditis (moderate-severe):</strong> Prednisolone 1–2 mg/kg/day × 2–3 weeks, then taper</li>
+      <li><strong>Chorea:</strong> Haloperidol or sodium valproate; carbamazepine</li>
+      <li><strong>CHF:</strong> Standard heart failure management</li>
+    </ul>
+
+    <h4>Secondary Prophylaxis (VERY IMPORTANT)</h4>
+    <table class="drug-table">
+      <tr><th>Duration</th><th>Condition</th><th>Drug</th></tr>
+      <tr><td>10 years or till 21 yrs (whichever longer)</td><td>RF without carditis</td><td>Benzathine Penicillin G 1.2 MU IM 3-weekly</td></tr>
+      <tr><td>10 years or till 25 yrs</td><td>RF + mild carditis (mild MR)</td><td>Same</td></tr>
+      <tr><td>Till 40 years or lifelong</td><td>Severe valvular disease</td><td>Same</td></tr>
+    </table>
+
+    <h4>Mitral Stenosis (MS)</h4>
+    <div class="ans-def"><strong>Definition:</strong> Narrowing of the mitral valve orifice. Normal area: 4–6 cm². Symptoms at &lt;2 cm². Critical MS: &lt;1 cm².</div>
+
+    <ul>
+      <li><strong>Aetiology:</strong> Rheumatic fever (MC 99%), Congenital, Calcification (elderly)</li>
+      <li><strong>Pathology:</strong> Leaflet thickening, commissural fusion, subvalvular disease → "fish-mouth" or "hockey stick" deformity on echo</li>
+    </ul>
+
+    <h4>Clinical Features of MS</h4>
+    <ul>
+      <li><strong>Symptoms:</strong> Dyspnoea on exertion (MC), haemoptysis (5 types), palpitations, systemic emboli, hoarseness (Ortner's syndrome — enlarged LA compresses RLN)</li>
+      <li><strong>Signs:</strong> Malar flush (mitral facies), AF, tapping apex beat, loud S1, opening snap (OS), low-pitched mid-diastolic rumbling murmur at apex (best in left lateral decubitus with bell)</li>
+      <li><strong>Severe MS:</strong> Narrow S2-OS gap (&lt;0.07 sec), long murmur, Graham-Steell murmur (pulmonary regurgitation)</li>
+    </ul>
+
+    <h4>Complications</h4>
+    <ul>
+      <li>Atrial fibrillation (MC complication) → systemic emboli → stroke</li>
+      <li>Pulmonary hypertension → RV failure</li>
+      <li>Haemoptysis, infective endocarditis</li>
+    </ul>
+
+    <h4>Investigations</h4>
+    <ul>
+      <li><strong>ECG:</strong> P-mitrale (broad bifid P wave in V1), AF, RV hypertrophy</li>
+      <li><strong>CXR:</strong> Straightening of left heart border, LA enlargement (double contour), Kerley B lines</li>
+      <li><strong>Echo (2D + Doppler):</strong> Gold standard — Wilkins score for PTMC eligibility (score ≤8)</li>
+    </ul>
+
+    <h4>Management of MS</h4>
+    <ul>
+      <li><strong>Medical:</strong> Diuretics, beta-blockers (rate control in AF), anticoagulation (warfarin) for AF or prior embolism, prophylaxis against RF and IE</li>
+      <li><strong>Percutaneous Transvenous Mitral Commissurotomy (PTMC):</strong> Balloon dilatation; preferred if Wilkins score ≤8, no LA thrombus, no significant MR — DOC for symptomatic severe MS</li>
+      <li><strong>Surgical:</strong> Open commissurotomy or mitral valve replacement (MVR) for unsuitable PTMC anatomy</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Q4: AMI -->
+<div class="qcard">
+  <div class="qcard-header" onclick="toggle(this)">
+    <span class="q-badge badge-long">LONG ESSAY</span>
+    <h3>Explain in detail causes, clinical features and management of Acute Myocardial Infarction (AMI)</h3>
+    <div class="qcard-toggle">▼</div>
+  </div>
+  <div class="qcard-body">
+    <div class="ans-def"><strong>Definition:</strong> AMI is myocardial necrosis resulting from prolonged ischaemia due to complete or near-complete occlusion of a coronary artery.</div>
+    <h4>Classification</h4>
+    <ul>
+      <li><strong>STEMI:</strong> ST elevation + troponin rise → transmural infarction</li>
+      <li><strong>NSTEMI:</strong> No ST elevation but ↑ troponin → subendocardial</li>
+      <li><strong>Unstable angina:</strong> No troponin rise (ACS spectrum)</li>
+    </ul>
+    <h4>Aetiology / Risk Factors</h4>
+    <div class="two-col">
+      <div class="col-box">
+        <h5>Non-modifiable</h5>
+        <ul><li>Age (&gt;45M, &gt;55F)</li><li>Male sex</li><li>Family history (1st degree &lt;55/65)</li><li>Diabetes mellitus</li></ul>
+      </div>
+      <div class="col-box">
+        <h5>Modifiable</h5>
+        <ul><li>Hypertension (strongest modifiable)</li><li>Smoking</li><li>Hyperlipidaemia</li><li>Obesity, sedentary lifestyle</li></ul>
+      </div>
+    </div>
+    <h4>Pathogenesis</h4>
+    <p style="font-size:14px;">Atherosclerotic plaque rupture → platelet aggregation → thrombus → coronary occlusion → ischaemia → infarction (irreversible at ~20 min if no reperfusion)</p>
+
+    <h4>Clinical Features</h4>
+    <ul>
+      <li><strong>Chest pain:</strong> Severe, crushing, retrosternal, radiation to left arm/jaw/epigastrium, lasting &gt;30 min, not relieved by nitrates</li>
+      <li><strong>Associated:</strong> Sweating (diaphoresis), nausea/vomiting, anxiety, sense of impending doom</li>
+      <li><strong>Atypical (diabetics/elderly):</strong> Silent MI, epigastric pain, dyspnoea only</li>
+      <li><strong>Signs:</strong> Tachycardia, hypotension (Killip III/IV), S3/S4 gallop, MR murmur (papillary muscle dysfunction), signs of heart failure</li>
+    </ul>
+
+    <h4>Investigations</h4>
+    <ul>
+      <li><strong>ECG (earliest):</strong> Hyperacute T waves → ST elevation → Q waves → T inversion</li>
+      <li><strong>Cardiac enzymes (most specific):</strong> Troponin I/T (rises at 3–6h, peaks 12–24h, remains elevated 7–10 days); CK-MB (rises 4–6h, returns normal 72h)</li>
+      <li><strong>2D Echo:</strong> Wall motion abnormality</li>
+      <li><strong>CBC, LFT, RFT, lipid profile, glucose, coagulation</strong></li>
+    </ul>
+
+    <h4>Management (MONA-BASH)</h4>
+    <div class="flowchart">
+      <span class="flow-box red">Morphine</span> +
+      <span class="flow-box red">O₂ (if SpO₂ &lt;90%)</span> +
+      <span class="flow-box red">Nitrates</span> +
+      <span class="flow-box red">Aspirin 300mg</span>
+      <br><span class="flow-arrow">+ </span>
+      <span class="flow-box">Clopidogrel/Ticagrelor (P2Y12 inhibitor)</span>
+      <br><span class="flow-arrow">+ Anticoagulation (Heparin/Enoxaparin)</span>
+      <br><span class="flow-arrow">↓ REPERFUSION (within 12h)</span>
+      <br><span class="flow-box teal">Primary PCI (&lt;90 min) — GOLD STANDARD</span>
+      <span class="flow-arrow"> OR </span>
+      <span class="flow-box gold">Thrombolysis (Streptokinase/tPA) if PCI not available</span>
+    </div>
+    <ul>
+      <li><strong>Beta-blocker:</strong> Metoprolol (if no contraindication) — ↓ mortality, ↓ infarct extension</li>
+      <li><strong>ACE inhibitor:</strong> Start within 24h — ↓ remodeling (especially if EF &lt;40%)</li>
+      <li><strong>Statin:</strong> High-intensity (Atorvastatin 80mg) — start immediately</li>
+    </ul>
+
+    <h4>Complications</h4>
+    <ul>
+      <li><strong>Early:</strong> Arrhythmias (VF, VT — MC cause of early death), cardiogenic shock, acute MR, free wall rupture, VSR</li>
+      <li><strong>Late:</strong> LV aneurysm, Dressler's syndrome (2–10 wks post-MI), CHF, mural thrombus</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Q5: Cardiomyopathies -->
+<div class="qcard">
+  <div class="qcard-header" onclick="toggle(this)">
+    <span class="q-badge badge-long">LONG ESSAY</span>
+    <h3>Describe types of cardiomyopathies, their etiology, clinical features and management</h3>
+    <div class="qcard-toggle">▼</div>
+  </div>
+  <div class="qcard-body">
+    <div class="ans-def"><strong>Definition:</strong> Cardiomyopathies are structural and functional abnormalities of the myocardium in the absence of coronary artery disease, hypertension, valvular disease or congenital heart disease (WHO).</div>
+    <table class="drug-table">
+      <tr><th>Type</th><th>Pathology</th><th>Aetiology</th><th>Clinical Feature</th><th>Treatment</th></tr>
+      <tr>
+        <td><strong>Dilated (DCM)</strong> — MC type</td>
+        <td>↓ EF, dilated all chambers</td>
+        <td>Alcohol (MC), viral myocarditis, pregnancy, idiopathic, haemochromatosis</td>
+        <td>CHF, AF, MR/TR murmur, S3 gallop, thromboemboli</td>
+        <td>ACEi, BB, spiro, diuretics, anticoagulation; CRT/ICD; transplant</td>
+      </tr>
+      <tr>
+        <td><strong>Hypertrophic (HCM)</strong></td>
+        <td>Asymmetric septal hypertrophy, ↑ EF, LVOTO</td>
+        <td>Autosomal dominant (sarcomere mutations — MYH7, MYBPC3)</td>
+        <td>Dyspnoea, angina, syncope, sudden cardiac death (young athletes); harsh systolic ejection murmur — ↑ with Valsalva, ↓ with squatting</td>
+        <td>Beta-blocker or Verapamil; avoid vasodilators, digoxin; ICD; septal myectomy/TASH</td>
+      </tr>
+      <tr>
+        <td><strong>Restrictive (RCM)</strong> — least common</td>
+        <td>Stiff non-compliant ventricle; ↑ filling pressure; normal wall thickness + EF</td>
+        <td>Amyloidosis (MC), sarcoidosis, haemochromatosis, eosinophilic</td>
+        <td>Mimics constrictive pericarditis; kussmaul's sign, ↑ JVP, oedema, hepatomegaly, "dip and plateau" LV filling pattern</td>
+        <td>Treat underlying cause; diuretics; avoid aggressive fluid removal; transplant</td>
+      </tr>
+    </table>
+    <div class="scoring-tip">Differentiating RCM from constrictive pericarditis is a classic exam question: CT/MRI (pericardial thickening) and endomyocardial biopsy distinguish them.</div>
+  </div>
+</div>
+
+<!-- SHORT ESSAYS CVS -->
+<div class="qcard">
+  <div class="qcard-header" onclick="toggle(this)">
+    <span class="q-badge badge-short">SHORT ESSAYS</span>
+    <h3>Atrial Fibrillation (3×) | Compensatory Mechanisms in Heart Failure (3×) | Acute Coronary Syndrome (2×)</h3>
+    <div class="qcard-toggle">▼</div>
+  </div>
+  <div class="qcard-body">
+    <h4>Atrial Fibrillation (AF)</h4>
+    <div class="ans-def"><strong>Definition:</strong> AF is an irregular, disorganised atrial arrhythmia with multiple chaotic electrical wavelets, characterised by absent P waves and irregularly irregular ventricular rhythm.</div>
+    <h4>Classification</h4>
+    <ul>
+      <li><strong>Paroxysmal:</strong> Terminates spontaneously within 7 days</li>
+      <li><strong>Persistent:</strong> Lasts &gt;7 days, requires cardioversion</li>
+      <li><strong>Long-standing persistent:</strong> &gt;1 year with rate-control strategy</li>
+      <li><strong>Permanent:</strong> Accepted by patient and physician; no cardioversion attempted</li>
+    </ul>
+    <h4>Aetiology (PIRATES)</h4>
+    <p style="font-size:14px;">Pulmonary disease, Ischaemia (CAD, AMI), Rheumatic heart disease (MS — MC valvular cause), Anaemia/Alcohol, Thyrotoxicosis (MC endocrine cause), Embolism (PE), Sepsis/Surgery</p>
+    <h4>ECG Features</h4>
+    <ul><li>Absent P waves → fibrillatory baseline</li><li>Irregularly irregular RR intervals</li><li>Narrow QRS (unless aberrant conduction/WPW)</li><li>Ventricular rate 100–180 bpm (uncontrolled)</li></ul>
+    <h4>Complications</h4>
+    <ul><li>Systemic embolism → stroke (5× higher risk)</li><li>Tachycardia-induced cardiomyopathy</li><li>CHF exacerbation</li></ul>
+    <h4>Management</h4>
+    <ul>
+      <li><strong>Rate control (preferred for most):</strong> Beta-blockers (metoprolol), Diltiazem, Digoxin (if heart failure)</li>
+      <li><strong>Rhythm control:</strong> DC cardioversion (haemodynamically unstable); Flecainide, Propafenone (no structural disease); Amiodarone (heart failure + AF)</li>
+      <li><strong>Anticoagulation (CHA₂DS₂-VASc score ≥2 in men, ≥3 in women):</strong> NOACs (Dabigatran, Rivaroxaban) preferred over Warfarin</li>
+      <li><strong>Catheter ablation:</strong> For symptomatic paroxysmal AF refractory to drug therapy</li>
+    </ul>
+
+    <h4>Compensatory Mechanisms in Heart Failure</h4>
+    <ol>
+      <li><strong>Frank-Starling mechanism:</strong> ↑ ventricular filling (preload) → ↑ fibre stretch → ↑ SV. Effective short-term; limited by excessive dilation.</li>
+      <li><strong>Cardiac hypertrophy:</strong> Increased myocardial mass → ↑ contractile force. Pressure overload → concentric hypertrophy (↑ wall thickness). Volume overload → eccentric hypertrophy (↑ chamber size).</li>
+      <li><strong>Sympathetic activation:</strong> ↑ HR, ↑ contractility via β₁ receptors; vasoconstriction maintains BP. Chronic activation → β₁ receptor downregulation → ↓ response.</li>
+      <li><strong>RAAS activation:</strong> ↓ renal perfusion → renin → angiotensin II → aldosterone → Na+/water retention → ↑ preload. Chronic: maladaptive → oedema, fibrosis.</li>
+      <li><strong>ANP/BNP:</strong> Released from stretched atria/ventricles → counter-regulatory (natriuretic, vasodilatory); marker of HF severity.</li>
+    </ol>
+    <div class="scoring-tip">Always contrast acute compensation (Frank-Starling, SNS) vs chronic/maladaptive compensation (hypertrophy, RAAS) — examiners reward this distinction.</div>
+
+    <h4>Classify ACS + Management of Unstable Angina</h4>
+    <div class="flowchart">
+      <span class="flow-box red">ACS = NSTEMI + UA + STEMI</span><br>
+      <span class="flow-arrow">↓ Troponin +ve?</span><br>
+      <span class="flow-box teal">Yes → NSTEMI</span> | <span class="flow-box gold">No → Unstable Angina</span>
+    </div>
+    <p><strong>Unstable Angina Management:</strong> Aspirin 300mg + Clopidogrel 300mg loading; anticoagulation (LMWH); beta-blocker; nitrates; risk stratify with TIMI/GRACE score; coronary angiography within 24–72h (invasive strategy)</p>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- UNIT 2: GASTROENTEROLOGY -->
+<!-- ============================================================ -->
+<div id="git" class="unit unit-git">
+  <div class="unit-label">Unit 2 — Extremely Important</div>
+  <h2>Gastroenterology (GIT)</h2>
+</div>
+
+<div class="qcard">
+  <div class="qcard-header" onclick="toggle(this)">
+    <span class="q-badge badge-long">LONG ESSAY</span>
+    <h3>Mention aetiology, pathogenesis, clinical features, management and complications of Cirrhosis of Liver — 5× repeated</h3>
+    <div class="qcard-toggle">▼</div>
+  </div>
+  <div class="qcard-body">
+    <div class="ans-def"><strong>Definition:</strong> Cirrhosis is irreversible, diffuse disruption of normal hepatic architecture by fibrosis with regenerative nodule formation, resulting from chronic hepatic injury (Sherlock).</div>
+    <h4>Aetiology</h4>
+    <div class="two-col">
+      <div class="col-box">
+        <h5>Common</h5>
+        <ul><li>Alcohol (MC in developed countries)</li><li>Chronic Hepatitis B, C</li><li>NAFLD/NASH (rapidly rising)</li></ul>
+      </div>
+      <div class="col-box">
+        <h5>Uncommon</h5>
+        <ul><li>Wilson's disease (copper), Haemochromatosis (iron)</li><li>Autoimmune hepatitis</li><li>PBC, PSC (biliary causes)</li><li>Drugs (methotrexate, amiodarone)</li><li>Cryptogenic</li></ul>
+      </div>
+    </div>
+    <h4>Pathogenesis</h4>
+    <p style="font-size:14px;">Chronic injury → hepatocyte necrosis → inflammation → <strong>stellate cell activation</strong> (Ito cells) → excessive collagen deposition → fibrosis → distorted architecture → portal hypertension → complications</p>
+
+    <h4>Clinical Features</h4>
+    <div class="two-col">
+      <div class="col-box">
+        <h5>Liver Cell Failure Signs</h5>
+        <ul>
+          <li>Jaundice</li>
+          <li>Encephalopathy (flapping tremor/asterixis)</li>
+          <li>Coagulopathy (bruising, bleeding)</li>
+          <li>Hypoalbuminaemia (oedema, ascites)</li>
+          <li>Spider naevi (&gt;5 — significant), palmar erythema</li>
+          <li>Fetor hepaticus</li>
+          <li>Leuconychia, Dupuytren's contracture</li>
+        </ul>
+      </div>
+      <div class="col-box">
+        <h5>Portal Hypertension Signs</h5>
+        <ul>
+          <li>Ascites</li>
+          <li>Splenomegaly</li>
+          <li>Caput medusae</li>
+          <li>Oesophageal varices → haematemesis</li>
+          <li>Anorectal varices</li>
+          <li>Thrombocytopaenia (hypersplenism)</li>
+        </ul>
+      </div>
+    </div>
+
+    <h4>Investigations</h4>
+    <ul>
+      <li><strong>LFT:</strong> ↑ bilirubin, ↑ ALT/AST (AST:ALT &gt;2 in alcoholic), ↓ albumin, ↑ PT</li>
+      <li><strong>CBC:</strong> Pancytopaenia (hypersplenism), macrocytosis (alcohol)</li>
+      <li><strong>USG abdomen:</strong> Nodular liver, splenomegaly, ascites — first-line imaging</li>
+      <li><strong>Upper GI endoscopy:</strong> Oesophageal varices grading</li>
+      <li><strong>Liver biopsy:</strong> Definitive diagnosis — shows bridging fibrosis, nodules (Metavir F4)</li>
+      <li><strong>HVPG:</strong> Hepatic venous pressure gradient &gt;10 mmHg = portal hypertension; &gt;12 mmHg = variceal haemorrhage risk</li>
+      <li><strong>Child-Pugh score (A/B/C) and MELD score:</strong> Prognosis</li>
+    </ul>
+
+    <h4>Complications and Their Management</h4>
+    <ul>
+      <li><strong>Ascites:</strong> Low-sodium diet, spironolactone (first-line), furosemide; large-volume paracentesis + albumin infusion; TIPS (refractory)</li>
+      <li><strong>Spontaneous Bacterial Peritonitis (SBP):</strong> PMN &gt;250 cells/mm³ in ascitic fluid; Cefotaxime IV 2g 8-hourly × 5 days; long-term prophylaxis: Norfloxacin 400mg/day</li>
+      <li><strong>Hepatic Encephalopathy (HE):</strong> Identify/treat precipitant (GI bleed, infection, constipation); Lactulose (↓ ammonia absorption, 2–3 soft stools/day); Rifaximin 550mg BD (second-line); dietary protein moderation (vegetable protein preferred)</li>
+      <li><strong>Variceal Haemorrhage:</strong> See below (separate topic)</li>
+      <li><strong>Hepatorenal Syndrome (HRS):</strong> Terlipressin + albumin; dialysis; liver transplant</li>
+      <li><strong>Hepatocellular Carcinoma (HCC):</strong> 6-monthly AFP + USG surveillance</li>
+    </ul>
+
+    <h4>Grading: Child-Pugh Score</h4>
+    <table class="drug-table">
+      <tr><th>Parameter</th><th>1 point</th><th>2 points</th><th>3 points</th></tr>
+      <tr><td>Encephalopathy</td><td>None</td><td>Grade 1–2</td><td>Grade 3–4</td></tr>
+      <tr><td>Ascites</td><td>None</td><td>Mild</td><td>Moderate/Severe</td></tr>
+      <tr><td>Bilirubin (μmol/L)</td><td>&lt;34</td><td>34–51</td><td>&gt;51</td></tr>
+      <tr><td>Albumin (g/dL)</td><td>&gt;3.5</td><td>2.8–3.5</td><td>&lt;2.8</td></tr>
+      <tr><td>PT prolongation (sec)</td><td>&lt;4</td><td>4–6</td><td>&gt;6</td></tr>
+    </table>
+    <p style="font-size:13px;">Class A: 5–6 (2-yr survival 85%), Class B: 7–9 (60%), Class C: 10–15 (35%) — MELD &gt;15: consider transplant listing</p>
+  </div>
+</div>
+
+<div class="qcard">
+  <div class="qcard-header" onclick="toggle(this)">
+    <span class="q-badge badge-long">LONG ESSAY</span>
+    <h3>Describe etiology, pathogenesis, clinical features, investigations and management of Acute Viral Hepatitis; Hepatitis A specifically — 4× repeated</h3>
+    <div class="qcard-toggle">▼</div>
+  </div>
+  <div class="qcard-body">
+    <h4>Hepatitis Viruses — Overview</h4>
+    <table class="drug-table">
+      <tr><th>Virus</th><th>Type</th><th>Route</th><th>Chronicity</th><th>Special Feature</th></tr>
+      <tr><td>HAV</td><td>RNA (Picornavirus)</td><td>Faeco-oral</td><td>No (never)</td><td>Vaccine-preventable; no chronic phase</td></tr>
+      <tr><td>HBV</td><td>DNA (Hepadnavirus)</td><td>Parenteral, sexual, vertical</td><td>Yes (5–10%)</td><td>HBsAg, HBeAg; cirrhosis + HCC</td></tr>
+      <tr><td>HCV</td><td>RNA (Flavivirus)</td><td>Parenteral (IVDU MC)</td><td>Yes (70–80%)</td><td>No vaccine; DAAs cure &gt;95%</td></tr>
+      <tr><td>HDV</td><td>RNA (defective)</td><td>Parenteral</td><td>Yes (co/superinfection)</td><td>Requires HBV; worst prognosis</td></tr>
+      <tr><td>HEV</td><td>RNA (Hepevirus)</td><td>Faeco-oral</td><td>No (usually)</td><td>Deadly in pregnancy (20–25% mortality)</td></tr>
+    </table>
+
+    <h4>Hepatitis A — Clinical Course</h4>
+    <div class="flowchart">
+      <span class="flow-box">Incubation (15–45 days)</span>
+      <span class="flow-arrow"> → </span>
+      <span class="flow-box gold">Prodromal: Fever, malaise, nausea, RUQ pain</span>
+      <span class="flow-arrow"> → </span>
+      <span class="flow-box teal">Icteric phase: Jaundice (dark urine, pale stools, icterus)</span>
+      <span class="flow-arrow"> → </span>
+      <span class="flow-box">Recovery (2–6 weeks)</span>
+    </div>
+    <h4>Investigations</h4>
+    <ul>
+      <li><strong>LFT:</strong> ↑ bilirubin (conjugated), markedly ↑ ALT/AST (ALT &gt; AST; may be &gt;1000 IU/L), ↑ ALP</li>
+      <li><strong>Serology:</strong> Anti-HAV IgM — diagnostic (acute); Anti-HAV IgG — past infection/immunity</li>
+      <li><strong>USS:</strong> Hepatomegaly, exclude other causes</li>
+      <li><strong>Acute liver failure indicators:</strong> PT &gt;100 sec, encephalopathy, hypoglycaemia</li>
+    </ul>
+    <h4>Management</h4>
+    <ul>
+      <li>No specific antiviral therapy for HAV</li>
+      <li>Rest, high-calorie/low-fat diet, adequate hydration</li>
+      <li>Avoid hepatotoxic drugs (paracetamol, alcohol)</li>
+      <li>Symptomatic: Anti-emetics, cholestyramine for pruritus</li>
+      <li><strong>Acute liver failure (Fulminant Hepatic Failure):</strong> ICU admission; FFP + Vit K (coagulopathy); lactulose (encephalopathy); maintain glucose; consider liver transplantation (King's College criteria)</li>
+      <li><strong>Prevention:</strong> HAV vaccine (2 doses); safe water; proper sanitation; passive immunoglobulin</li>
+    </ul>
+  </div>
+</div>
+
+<div class="qcard">
+  <div class="qcard-header" onclick="toggle(this)">
+    <span class="q-badge badge-short">SHORT ESSAYS</span>
+    <h3>Acute Pancreatitis (4×) | Variceal Bleed (4×) | Ulcerative Colitis (3×) | Crohn's Disease (2×)</h3>
+    <div class="qcard-toggle">▼</div>
+  </div>
+  <div class="qcard-body">
+    <h4>Acute Pancreatitis</h4>
+    <div class="ans-def"><strong>Definition:</strong> Acute inflammatory process of the pancreas with variable involvement of peripancreatic tissues, remote organs and systems, due to inappropriate activation of pancreatic enzymes.</div>
+    <p><strong>Aetiology (GET SMASHED):</strong> Gallstones (MC 40–50%), Ethanol (30%), Trauma, Steroids, Mumps/Malignancy, Autoimmune (IPMN), Scorpion sting, Hypercalcaemia/Hypertriglyceridaemia, ERCP, Drugs (azathioprine, furosemide)</p>
+    <h4>Pathogenesis</h4>
+    <p style="font-size:14px;">Premature activation of trypsinogen → trypsin → auto-digestion of pancreas → inflammatory cascade → SIRS → multi-organ failure (severe)</p>
+    <h4>Clinical Features</h4>
+    <ul>
+      <li>Severe epigastric pain, radiating to back ("boring"), relieved by leaning forward</li>
+      <li>Nausea, vomiting (not relieved by vomiting), fever</li>
+      <li>Epigastric tenderness, rigidity, paralytic ileus</li>
+      <li><strong>Haemorrhagic pancreatitis:</strong> Cullen's sign (periumbilical bruising), Grey-Turner's sign (flank bruising)</li>
+    </ul>
+    <h4>Severity Assessment — Revised Atlanta Criteria + Ranson's</h4>
+    <div class="two-col">
+      <div class="col-box">
+        <h5>Ranson's Criteria at Admission</h5>
+        <ul>
+          <li>Age &gt;55, WBC &gt;16,000, Glucose &gt;200 mg/dL, LDH &gt;350 IU/L, AST &gt;250 IU/L</li>
+        </ul>
+      </div>
+      <div class="col-box">
+        <h5>At 48 Hours</h5>
+        <ul>
+          <li>Haematocrit drop &gt;10%, BUN rise &gt;5 mg/dL, Ca²⁺ &lt;8 mg/dL, PaO₂ &lt;60 mmHg, Base deficit &gt;4, Fluid sequestration &gt;6L</li>
+        </ul>
+      </div>
+    </div>
+    <p style="font-size:13px;">Score ≥3: severe pancreatitis (mortality 15–20%); APACHE II ≥8: severe; CT Severity Index (CTSI) for necrosis assessment</p>
+    <h4>Investigations</h4>
+    <ul><li>Serum amylase (&gt;3× upper limit) / Lipase (more specific, elevated longer)</li><li>Serum lipase preferred — more sensitive and specific</li><li>CT abdomen (CECT): Confirms diagnosis, assesses necrosis, Balthazar grading</li><li>USS: Gallstones (aetiology)</li></ul>
+    <h4>Management</h4>
+    <ul>
+      <li><strong>Nil by mouth, aggressive IV fluid resuscitation</strong> (Hartmann's solution preferred over saline)</li>
+      <li>Adequate analgesia (pethidine historically used; now parenteral morphine/NSAIDs)</li>
+      <li>Early enteral nutrition via nasojejunal tube (within 48h in severe) — better than TPN</li>
+      <li>Antibiotics: Only for proven infected necrosis (Imipenem or Meropenem)</li>
+      <li>ERCP + sphincterotomy: For persistent biliary obstruction/cholangitis within 72h</li>
+      <li>Surgery/Radiological drainage: For infected pancreatic necrosis, abscesses, pseudocysts causing symptoms</li>
+    </ul>
+    <h4>Complications</h4>
+    <ul><li>Pseudocyst (MC), abscess, necrosis</li><li>ARDS, ARF, DIC, hypocalcaemia</li><li>Splenic vein thrombosis, haemorrhage</li></ul>
+
+    <hr style="border:1px dashed var(--border); margin: 1.5rem 0;">
+
+    <h4>Management of Oesophageal Variceal Bleed (4×)</h4>
+    <div class="scoring-tip">Structure as: ABC → Resuscitation → Pharmacotherapy → Endoscopy → Secondary prophylaxis</div>
+    <div class="flowchart">
+      <span class="flow-box red">AIRWAY — protect; intubate if GCS &lt;8 or massive bleed</span><br>
+      <span class="flow-arrow">↓</span><br>
+      <span class="flow-box">2 large-bore IV cannula; CBC, LFT, PT, crossmatch</span><br>
+      <span class="flow-arrow">↓</span><br>
+      <span class="flow-box teal">Terlipressin 2mg IV 6-hourly (first-line vasoactive drug) × 5 days</span><br>
+      <span class="flow-arrow">↓</span><br>
+      <span class="flow-box gold">Urgent EGD (Upper endoscopy) within 12h → Band ligation (EVL) — treatment of choice</span><br>
+      <span class="flow-arrow">↓ Rebleed</span><br>
+      <span class="flow-box red">Balloon tamponade (Sengstaken-Blakemore) as bridge → TIPSS</span>
+    </div>
+    <ul>
+      <li><strong>Antibiotics:</strong> Ceftriaxone 1g/day × 7 days (reduces SBP + rebleed risk)</li>
+      <li><strong>Target Hb 7–8 g/dL</strong> (restrictive transfusion — excessive transfusion raises portal pressure)</li>
+      <li><strong>Secondary prophylaxis:</strong> Non-selective beta-blocker (Propranolol or Carvedilol) + EVL every 2–4 weeks until eradication; TIPSS if failed</li>
+    </ul>
+
+    <hr style="border:1px dashed var(--border); margin: 1.5rem 0;">
+
+    <h4>Ulcerative Colitis (UC)</h4>
+    <div class="ans-def"><strong>Definition:</strong> UC is an idiopathic chronic inflammatory bowel disease affecting the colonic mucosa and submucosa continuously from the rectum proximally, characterised by relapses and remissions.</div>
+    <h4>Pathology</h4>
+    <ul><li>Continuous, superficial mucosal inflammation from rectum proximally (never skip lesions)</li><li>Crypt abscesses (pathognomonic), goblet cell depletion, pseudopolyps in chronic disease</li><li>Never transmural (unlike Crohn's)</li></ul>
+    <h4>Clinical Features</h4>
+    <ul>
+      <li>Bloody diarrhoea with mucus (cardinal symptom), tenesmus, urgency</li>
+      <li>Crampy lower abdominal pain (relieved by defaecation)</li>
+      <li>Fever, weight loss, anaemia in severe disease</li>
+    </ul>
+    <h4>Extra-Intestinal Manifestations (EIM)</h4>
+    <p style="font-size:14px;"><strong>Parallel disease activity:</strong> Peripheral arthropathy, Erythema nodosum, Episcleritis, Aphthous ulcers<br>
+    <strong>Independent of activity:</strong> Pyoderma gangrenosum, Uveitis, Ankylosing spondylitis (HLA-B27 associated), PSC (primary sclerosing cholangitis)</p>
+    <h4>Investigations</h4>
+    <ul><li>Stool C/S + microscopy (to exclude infection)</li><li>Colonoscopy + biopsy (gold standard) — continuous inflammation, granular, friable mucosa</li><li>CRP, ESR, CBC, albumin — severity assessment</li><li>Truelove &amp; Witts criteria for severity classification</li></ul>
+    <h4>Management</h4>
+    <table class="drug-table">
+      <tr><th>Severity</th><th>Treatment</th></tr>
+      <tr><td>Mild (proctitis/proctosigmoiditis)</td><td>Topical 5-ASA (mesalazine suppository/enema)</td></tr>
+      <tr><td>Mild-moderate (left-sided)</td><td>Oral + topical 5-ASA</td></tr>
+      <tr><td>Moderate</td><td>Oral corticosteroids (prednisolone 40mg/day)</td></tr>
+      <tr><td>Severe (Truelove &amp; Witts)</td><td>IV hydrocortisone 100mg 6-hourly; if no response in 3 days → IV ciclosporin or IV infliximab; colectomy if still unresponsive (Oxford regimen)</td></tr>
+    </table>
+    <p><strong>Maintenance:</strong> 5-ASA (sulphasalazine, mesalazine) orally; Azathioprine/6-MP for steroid-dependent; Biologics (infliximab, adalimumab) for refractory disease</p>
+    <p><strong>Surgery (colectomy):</strong> Toxic megacolon, perforation, massive haemorrhage, dysplasia/cancer, medically refractory</p>
+
+    <hr style="border:1px dashed var(--border); margin: 1.5rem 0;">
+
+    <h4>Crohn's Disease vs Ulcerative Colitis — Key Distinguishing Features</h4>
+    <table class="drug-table">
+      <tr><th>Feature</th><th>Crohn's Disease</th><th>Ulcerative Colitis</th></tr>
+      <tr><td>Distribution</td><td>Any part of GIT (mouth to anus); skip lesions</td><td>Colon only; continuous from rectum</td></tr>
+      <tr><td>Layer affected</td><td>Transmural</td><td>Mucosal + submucosal only</td></tr>
+      <tr><td>Rectal involvement</td><td>Spared (50%)</td><td>Always involved (100%)</td></tr>
+      <tr><td>Blood in stool</td><td>Less common</td><td>Classic feature</td></tr>
+      <tr><td>Perianal disease</td><td>Common (fistulae, abscesses)</td><td>Uncommon</td></tr>
+      <tr><td>Pathology</td><td>Non-caseating granulomas, cobblestone, rose-thorn ulcers</td><td>Crypt abscesses, pseudopolyps</td></tr>
+      <tr><td>Cancer risk</td><td>Slight increase</td><td>High (long-standing pancolitis)</td></tr>
+    </table>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- UNIT 3: ENDOCRINOLOGY -->
+<!-- ============================================================ -->
+<div id="endo" class="unit unit-endo">
+  <div class="unit-label">Unit 3 — Core Questions</div>
+  <h2>Endocrinology</h2>
+</div>
+
+<div class="qcard">
+  <div class="qcard-header" onclick="toggle(this)">
+    <span class="q-badge badge-long">LONG ESSAY</span>
+    <h3>Discuss the clinical features of Hypothyroidism, its complications and management (4×); Write etiology, clinical features, diagnosis and treatment</h3>
+    <div class="qcard-toggle">▼</div>
+  </div>
+  <div class="qcard-body">
+    <div class="ans-def"><strong>Definition:</strong> Hypothyroidism is a clinical syndrome resulting from deficiency of thyroid hormones (T₃, T₄), causing a generalised slowing of metabolic processes.</div>
+    <h4>Aetiology</h4>
+    <ul>
+      <li><strong>Primary (most common — 95%):</strong> Autoimmune (Hashimoto's thyroiditis — MC cause worldwide), post-radioiodine/thyroidectomy, iodine deficiency (MC worldwide), drugs (amiodarone, lithium)</li>
+      <li><strong>Secondary:</strong> Pituitary failure (↓ TSH)</li>
+      <li><strong>Tertiary:</strong> Hypothalamic failure (↓ TRH)</li>
+    </ul>
+    <h4>Clinical Features (Systematic — organ by organ)</h4>
+    <div class="two-col">
+      <div class="col-box">
+        <h5>Metabolic / Constitutional</h5>
+        <ul>
+          <li>Weight gain with poor appetite</li>
+          <li>Cold intolerance, hypothermia</li>
+          <li>Fatigue, lethargy, constipation</li>
+          <li>Hoarseness of voice (myxoedematous larynx)</li>
+          <li>Bradycardia, ↓ BP, diastolic hypertension</li>
+        </ul>
+      </div>
+      <div class="col-box">
+        <h5>Neurological / Dermatological</h5>
+        <ul>
+          <li>Slow relaxation of reflexes (hung-up reflex — pathognomonic)</li>
+          <li>Carpal tunnel syndrome, peripheral neuropathy</li>
+          <li>Depression, psychosis (myxoedema madness)</li>
+          <li>Dry, coarse, pale skin; non-pitting oedema (myxoedema)</li>
+          <li>Hair loss (lateral 1/3 eyebrow — Hertoghe's sign), brittle nails</li>
+          <li>Macroglossia, periorbital puffiness</li>
+        </ul>
+      </div>
+    </div>
+    <ul>
+      <li><strong>Cardiovascular:</strong> Bradycardia, pericardial effusion, ↑ LDL, ↑ risk of IHD</li>
+      <li><strong>Reproductive:</strong> Menorrhagia (F), erectile dysfunction (M), galactorrhoea (↑ TRH → ↑ prolactin)</li>
+    </ul>
+
+    <h4>Investigations</h4>
+    <ul>
+      <li><strong>TSH (first-line):</strong> ↑ TSH in primary hypothyroidism (sensitive and specific)</li>
+      <li><strong>Free T₄:</strong> ↓ in overt hypothyroidism; normal in subclinical (↑ TSH + normal fT4)</li>
+      <li><strong>Anti-TPO antibodies:</strong> Positive in Hashimoto's (90%); anti-thyroglobulin also raised</li>
+      <li><strong>Lipid profile:</strong> Hypercholesterolaemia</li>
+      <li><strong>CBC:</strong> Normocytic/macrocytic anaemia</li>
+      <li><strong>ECG:</strong> Bradycardia, low voltage, T-wave inversion, prolonged QT</li>
+      <li><strong>USS thyroid:</strong> Heterogeneous echo texture (Hashimoto's)</li>
+    </ul>
+
+    <h4>Management</h4>
+    <ul>
+      <li><strong>Levothyroxine (L-T₄):</strong> Drug of choice; 1.6 μg/kg/day; start low (25–50 μg) especially in elderly/IHD; increase every 4–6 weeks</li>
+      <li><strong>Target:</strong> TSH 0.5–2.5 mIU/L; monitor 6-weekly initially, then annually</li>
+      <li><strong>Take on empty stomach, 30 min before breakfast</strong></li>
+      <li><strong>Subclinical hypothyroidism:</strong> Treat if TSH &gt;10 mIU/L, or symptomatic, or pregnancy</li>
+    </ul>
+
+    <h4>Myxoedema Coma (Life-threatening Emergency)</h4>
+    <div class="ans-box">
+      <strong>Features:</strong> Altered consciousness, hypothermia (&lt;35°C), hypoventilation, hyponatraemia, hypoglycaemia, bradycardia, preceded by precipitant (infection, surgery, cold exposure, sedatives)<br>
+      <strong>Management:</strong>
+      <ul>
+        <li>ICU admission; active rewarming (avoid rapid rewarming → vasodilation → hypotension)</li>
+        <li>IV Levothyroxine 200–400 μg loading, then 50–100 μg/day</li>
+        <li>IV Liothyronine (T₃) 10–20 μg 8-hourly if no response</li>
+        <li>IV Hydrocortisone 100mg 8-hourly (assume associated adrenal insufficiency until excluded)</li>
+        <li>Ventilatory support, glucose correction, treat infection</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="qcard">
+  <div class="qcard-header" onclick="toggle(this)">
+    <span class="q-badge badge-long">LONG ESSAY</span>
+    <h3>Etiology, clinical features, investigations and management of Cushing's Syndrome; Investigations of suspected Cushing's (4×)</h3>
+    <div class="qcard-toggle">▼</div>
+  </div>
+  <div class="qcard-body">
+    <div class="ans-def"><strong>Definition:</strong> Cushing's syndrome is the constellation of clinical features resulting from prolonged exposure to inappropriately high levels of glucocorticoids (endogenous or exogenous).</div>
+    <h4>Aetiology</h4>
+    <ul>
+      <li><strong>Exogenous (MC overall):</strong> Iatrogenic steroid use</li>
+      <li><strong>Cushing's Disease (ACTH-dependent, MC endogenous):</strong> Pituitary adenoma secreting ACTH (70%)</li>
+      <li><strong>Ectopic ACTH (ACTH-dependent):</strong> SCLC, carcinoid, phaeochromocytoma</li>
+      <li><strong>Adrenal adenoma/carcinoma (ACTH-independent):</strong> Autonomous cortisol production (20%)</li>
+    </ul>
+    <h4>Clinical Features ("Cushing's Moon Face")</h4>
+    <div class="two-col">
+      <div class="col-box">
+        <h5>Classic Features</h5>
+        <ul>
+          <li>Moon face, central obesity, buffalo hump</li>
+          <li>Proximal muscle weakness</li>
+          <li>Purple striae (&gt;1 cm — specific)</li>
+          <li>Easy bruising, thin skin</li>
+          <li>Hypertension, diabetes mellitus</li>
+          <li>Osteoporosis, fractures</li>
+        </ul>
+      </div>
+      <div class="col-box">
+        <h5>Other Features</h5>
+        <ul>
+          <li>Hirsutism, acne, menstrual irregularity</li>
+          <li>Depression, psychosis</li>
+          <li>Supraclavicular fat pads</li>
+          <li>Hypokalaemia (ectopic ACTH)</li>
+          <li>Poor wound healing, infections</li>
+          <li>Growth retardation (children)</li>
+        </ul>
+      </div>
+    </div>
+    <h4>Investigations (Step-wise)</h4>
+    <div class="flowchart">
+      <span class="flow-box gold">Step 1 — Confirm Hypercortisolism</span><br>
+      <span class="flow-arrow">↓</span><br>
+      <span style="font-size:12px;">24-hr UFC (urine free cortisol) — &gt;3× ULN: confirmatory<br>Late-night salivary cortisol (×2) — best screening test<br>Low-dose DST (1 mg overnight) — cortisol &lt;50 nmol/L rules out</span><br>
+      <span class="flow-arrow">↓ Confirmed</span><br>
+      <span class="flow-box">Step 2 — Determine ACTH dependency</span><br>
+      <span class="flow-arrow">↓</span><br>
+      <span style="font-size:12px;">Plasma ACTH: Low (&lt;5 pg/mL) = ACTH-independent (adrenal); High (&gt;20) = ACTH-dependent</span><br>
+      <span class="flow-arrow">↓ ACTH-dependent</span><br>
+      <span class="flow-box teal">Step 3 — Localise source (pituitary vs ectopic)</span><br>
+      <span class="flow-arrow">↓</span><br>
+      <span style="font-size:12px;">High-dose DST (8 mg overnight): suppression → pituitary (Cushing's disease)<br>No suppression → ectopic ACTH<br>MRI pituitary; CRH stimulation test; IPSS (inferior petrosal sinus sampling) — gold standard for localisation</span>
+    </div>
+    <h4>Treatment</h4>
+    <ul>
+      <li><strong>Cushing's disease:</strong> Trans-sphenoidal adenomectomy — treatment of choice; radiation if surgery fails; medical (ketoconazole, metyrapone, pasireotide)</li>
+      <li><strong>Adrenal adenoma:</strong> Laparoscopic adrenalectomy</li>
+      <li><strong>Ectopic ACTH:</strong> Treat primary tumour; bilateral adrenalectomy if not localisable</li>
+      <li><strong>Post-treatment:</strong> Adrenal insufficiency → glucocorticoid replacement; taper slowly</li>
+    </ul>
+  </div>
+</div>
+
+<div class="qcard">
+  <div class="qcard-header" onclick="toggle(this)">
+    <span class="q-badge badge-short">SHORT ESSAYS</span>
+    <h3>Graves Disease (3×) | DKA Management (2×) | Hypoglycaemia | Diabetic Complications</h3>
+    <div class="qcard-toggle">▼</div>
+  </div>
+  <div class="qcard-body">
+    <h4>Graves' Disease</h4>
+    <div class="ans-def"><strong>Definition:</strong> Graves' disease is an autoimmune hyperthyroidism caused by TSH receptor stimulating antibodies (TRAb/TSI), characterised by a triad of hyperthyroidism, exophthalmos and pretibial myxoedema.</div>
+    <h4>Pathogenesis</h4>
+    <p style="font-size:14px;">TSI (Thyroid-stimulating immunoglobulins) = IgG antibodies that bind and activate TSH receptor → ↑ T₃/T₄ production → hyperthyroidism; orbital fibroblast stimulation → glycosaminoglycan accumulation → exophthalmos</p>
+    <h4>Clinical Features of Hyperthyroidism</h4>
+    <div class="two-col">
+      <div class="col-box">
+        <h5>Sympathoadrenal</h5>
+        <ul><li>Tremor, palpitations, AF</li><li>Heat intolerance, sweating</li><li>Weight loss despite ↑ appetite</li><li>Diarrhoea</li><li>Anxiety, irritability, insomnia</li></ul>
+      </div>
+      <div class="col-box">
+        <h5>Graves-Specific</h5>
+        <ul><li>Exophthalmos (proptosis)</li><li>Lid lag, lid retraction</li><li>Chemosis, diplopia (ophthalmoplegia)</li><li>Pretibial myxoedema (indurated skin over shins)</li><li>Thyroid acropachy (periosteal new bone)</li><li>Diffuse goitre with bruit</li></ul>
+      </div>
+    </div>
+    <h4>Investigations</h4>
+    <ul><li>↓ TSH (suppressed); ↑ fT₃, fT₄</li><li>TRAb (TSH receptor antibodies) — confirmatory for Graves'; anti-TPO usually positive</li><li>Technetium (⁹⁹ᵐTc) scan: diffuse uptake</li><li>ECG: Sinus tachycardia, AF</li></ul>
+    <h4>Treatment</h4>
+    <ul>
+      <li><strong>Antithyroid drugs (first-line for most):</strong> Carbimazole 40 mg/day (titration block) or propylthiouracil (PTU — preferred in pregnancy 1st trimester); maintain TSH in normal range; treat for 12–18 months; 50% relapse rate</li>
+      <li><strong>Beta-blocker:</strong> Propranolol 40–80 mg TDS (symptomatic relief — tremor, palpitations, anxiety) — does not reduce thyroid hormones</li>
+      <li><strong>Radioiodine (¹³¹I):</strong> Outpatient; first-line in USA; avoid in active ophthalmopathy, pregnancy, breastfeeding; causes delayed hypothyroidism</li>
+      <li><strong>Surgery (Thyroidectomy):</strong> Large goitre with compressive symptoms, suspected malignancy, failed medical, patient preference</li>
+    </ul>
+
+    <h4>DKA Management (Diabetic Ketoacidosis)</h4>
+    <div class="ans-def"><strong>Diagnosis:</strong> Blood glucose &gt;11 mmol/L + ketones &gt;3 mmol/L (or urinary ketones ++) + pH &lt;7.3 (or bicarbonate &lt;15 mEq/L)</div>
+    <div class="flowchart">
+      <span class="flow-box red">0–60 min: IV Normal Saline 1L/hr × 2h; Insulin infusion 0.1 U/kg/hr</span><br>
+      <span class="flow-arrow">↓ K⁺ &gt;3.5 mEq/L (before insulin)</span><br>
+      <span class="flow-box">Potassium replacement (20–40 mEq/L in fluids); never give insulin if K⁺ &lt;3.5</span><br>
+      <span class="flow-arrow">↓ Glucose falls to 14 mmol/L</span><br>
+      <span class="flow-box teal">Switch to 5% dextrose + NS; continue insulin at 0.05 U/kg/hr</span><br>
+      <span class="flow-arrow">↓ Resolution: pH &gt;7.3, bicarb &gt;15, ketones &lt;0.3</span><br>
+      <span class="flow-box gold">Transition to SC insulin; overlap IV insulin for 1h</span>
+    </div>
+    <p><strong>Monitoring:</strong> Hourly glucose; 2-hourly ketones, VBG, K⁺ until resolved</p>
+    <p><strong>Complications of DKA treatment:</strong> Hypoglycaemia, hypokalaemia, cerebral oedema (children — avoid rapid osmolar shifts)</p>
+
+    <h4>Acute and Chronic Complications of Diabetes Mellitus</h4>
+    <div class="two-col">
+      <div class="col-box">
+        <h5>Acute Complications</h5>
+        <ul>
+          <li>DKA (Type 1 MC)</li>
+          <li>HONK/HHS (Hyperosmolar Hyperglycaemic State — Type 2)</li>
+          <li>Hypoglycaemia (MC acute complication)</li>
+          <li>Lactic acidosis (metformin-related)</li>
+        </ul>
+      </div>
+      <div class="col-box">
+        <h5>Chronic Complications (Microvascular)</h5>
+        <ul>
+          <li>Retinopathy (MC cause of blindness in working age)</li>
+          <li>Nephropathy (MC cause of CKD/ESRD)</li>
+          <li>Neuropathy: peripheral, autonomic, mononeuropathy</li>
+          <li><strong>Macrovascular:</strong> IHD, PVD, CVA</li>
+        </ul>
+      </div>
+    </div>
+    <h4>Hypoglycaemia</h4>
+    <div class="ans-def"><strong>Whipple's Triad:</strong> (1) Symptoms of hypoglycaemia, (2) Blood glucose &lt;2.8 mmol/L (&lt;50 mg/dL), (3) Symptoms relieved by glucose administration</div>
+    <p><strong>Management:</strong> Conscious: 15–20g oral glucose (glucose tablets/juice); unconscious: IV Dextrose 25–50 mL of 50% (D50) or IM glucagon 1mg; recheck glucose in 15 min</p>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- UNIT 4: RHEUMATOLOGY -->
+<!-- ============================================================ -->
+<div id="rheum" class="unit unit-rheum">
+  <div class="unit-label">Unit 4 — Most Important</div>
+  <h2>Immunology &amp; Rheumatology</h2>
+</div>
+
+<div class="qcard">
+  <div class="qcard-header" onclick="toggle(this)">
+    <span class="q-badge badge-long">LONG ESSAY</span>
+    <h3>Discuss the aetiology, pathophysiology, clinical features and management of Rheumatoid Arthritis — 4× repeated</h3>
+    <div class="qcard-toggle">▼</div>
+  </div>
+  <div class="qcard-body">
+    <div class="ans-def"><strong>Definition:</strong> Rheumatoid arthritis is a chronic systemic autoimmune inflammatory arthritis characterised by symmetrical, deforming, predominantly small joint polyarthritis, with extra-articular manifestations and seropositivity (RF/anti-CCP).</div>
+    <h4>Aetiology (Multifactorial)</h4>
+    <ul>
+      <li><strong>Genetic:</strong> HLA-DR4 (70%), HLA-DR1; shared epitope hypothesis</li>
+      <li><strong>Environmental:</strong> Smoking (most important modifiable risk factor), periodontal disease (P. gingivalis), microbiome changes</li>
+      <li><strong>Hormonal:</strong> Female predominance (F:M = 3:1); worse in pregnancy</li>
+    </ul>
+    <h4>Pathogenesis</h4>
+    <p style="font-size:14px;">Trigger (infection/smoking) → antigen presentation by macrophages/dendritic cells → T-cell (CD4+) activation → B-cell activation → RF + anti-CCP antibodies → immune complexes → synovitis → <strong>pannus</strong> (invasive granulation tissue) formation → cartilage + bone erosion → joint destruction</p>
+    <p style="font-size:13px;"><strong>Key cytokines:</strong> TNF-α, IL-1, IL-6, IL-17 — targets for biologic therapy</p>
+
+    <h4>Clinical Features</h4>
+    <p><strong>Articular:</strong></p>
+    <ul>
+      <li>Symmetrical, small joint polyarthritis (MCPJs, PIPJs — "sparing DIPJs")</li>
+      <li>Morning stiffness &gt;1 hour (hallmark) — improves with activity</li>
+      <li>Warm, swollen, tender joints; soft tissue swelling ("boggy")</li>
+      <li>Classic deformities: Swan-neck deformity (PIPJ hyperextension + DIPJ flexion), Boutonnière deformity (PIPJ flexion + DIPJ extension), Z-deformity of thumb, ulnar deviation at MCPJs, Subluxation</li>
+      <li>Atlanto-axial subluxation → C1-C2 instability (risk of spinal cord compression)</li>
+    </ul>
+
+    <h4>Extra-Articular Manifestations (3× repeated)</h4>
+    <div class="two-col">
+      <div class="col-box">
+        <h5>Common</h5>
+        <ul>
+          <li>Rheumatoid nodules (subcutaneous, RF+)</li>
+          <li>Anaemia of chronic disease</li>
+          <li>Vasculitis (nail-fold infarcts, ulcers)</li>
+          <li>Scleritis, episcleritis (eye)</li>
+          <li>Secondary Sjögren's (dry eyes/mouth)</li>
+        </ul>
+      </div>
+      <div class="col-box">
+        <h5>Systemic</h5>
+        <ul>
+          <li>Pulmonary: Pleural effusion, ILD, Caplan's syndrome (miners)</li>
+          <li>Cardiac: Pericarditis, myocarditis, accelerated IHD</li>
+          <li>Renal: Secondary amyloidosis (AA), drug toxicity</li>
+          <li>Felty's syndrome: RA + splenomegaly + leucopenia</li>
+          <li>Carpal tunnel syndrome</li>
+        </ul>
+      </div>
+    </div>
+
+    <h4>Investigations</h4>
+    <ul>
+      <li><strong>RF (Rheumatoid Factor):</strong> IgM anti-IgG; positive in 70–80%; titre correlates with disease activity</li>
+      <li><strong>Anti-CCP antibodies:</strong> Sensitivity 70%, specificity &gt;95% — better than RF; predicts erosive disease</li>
+      <li><strong>ESR, CRP:</strong> Elevated; disease activity markers</li>
+      <li><strong>CBC:</strong> Normocytic normochromic anaemia; thrombocytosis (active disease)</li>
+      <li><strong>X-ray (hands + feet):</strong> Periarticular osteopenia (early), joint space narrowing, erosions at joint margins (late), Larsen grading</li>
+      <li><strong>MRI/USS:</strong> Earlier detection of erosions and synovitis</li>
+    </ul>
+
+    <h4>ACR/EULAR 2010 Classification Criteria (score ≥6/10 = definite RA)</h4>
+    <p style="font-size:13px;">Joint involvement (0–5), Serology — RF/anti-CCP (0–3), Acute-phase reactants — CRP/ESR (0–1), Duration of symptoms (0–1)</p>
+
+    <h4>Management</h4>
+    <div class="scoring-tip">Structure: Non-pharmacological → NSAIDs (bridges) → csDMARDs → bDMARDs/tsDMARDs → treat-to-target strategy (DAS28 &lt;2.6)</div>
+    <ul>
+      <li><strong>NSAIDs:</strong> Symptom relief only; do not prevent erosions; add PPI cover</li>
+      <li><strong>Corticosteroids:</strong> Low-dose prednisolone (bridging while DMARDs start); intra-articular injection</li>
+      <li><strong>csDMARDs (conventional):</strong>
+        <ul>
+          <li>Methotrexate (MTX) — anchor drug of choice; 15–25 mg/week oral/SC; supplement folic acid 5mg/week; monitor LFT, CBC</li>
+          <li>Hydroxychloroquine — mild disease; ophthalmology check annually</li>
+          <li>Sulfasalazine — combination with MTX; leflunomide</li>
+        </ul>
+      </li>
+      <li><strong>Biological DMARDs (bDMARDs) — for inadequate csDMARD response:</strong>
+        <ul>
+          <li>Anti-TNF: Etanercept, Infliximab, Adalimumab (screen TB before use)</li>
+          <li>Anti-IL-6: Tocilizumab</li>
+          <li>Anti-CD20: Rituximab (B-cell depletion)</li>
+          <li>T-cell co-stimulation blocker: Abatacept</li>
+        </ul>
+      </li>
+      <li><strong>JAK inhibitors (tsDMARDs):</strong> Tofacitinib, Baricitinib (oral; if bDMARDs fail)</li>
+      <li><strong>Surgical:</strong> Synovectomy, joint replacement (hip, knee), tendon repair, atlanto-axial fusion</li>
+    </ul>
+  </div>
+</div>
+
+<div class="qcard">
+  <div class="qcard-header" onclick="toggle(this)">
+    <span class="q-badge badge-short">SHORT ESSAYS</span>
+    <h3>Seronegative Arthritis (3×) | Reactive Arthritis (2×) | Management of Acute Gout (3×)</h3>
+    <div class="qcard-toggle">▼</div>
+  </div>
+  <div class="qcard-body">
+    <h4>Seronegative Spondyloarthropathies</h4>
+    <div class="ans-def"><strong>Definition:</strong> A group of inflammatory arthritides with shared clinical features: HLA-B27 association, seronegative (RF-negative), axial skeleton involvement, asymmetric oligoarthritis, enthesitis, and extra-articular features.</div>
+    <p><strong>Types:</strong> Ankylosing Spondylitis (AS), Reactive arthritis (Reiter's), Psoriatic arthritis, IBD-associated arthropathy, Undifferentiated spondyloarthropathy</p>
+    <h4>Ankylosing Spondylitis</h4>
+    <ul>
+      <li>Young males (&lt;40 yrs), HLA-B27 (95%)</li>
+      <li>Inflammatory low back pain (worse in morning, improves with exercise)</li>
+      <li>Sacroiliitis (first radiological sign), bamboo spine (late)</li>
+      <li>Extra-axial: Uveitis (MC extra-articular, 25%), aortic regurgitation, ILD, inflammatory bowel disease</li>
+      <li>Investigations: Sacroiliac X-ray/MRI (early), HLA-B27, ↑ CRP/ESR; modified New York criteria for diagnosis</li>
+      <li>Treatment: NSAIDs (naproxen, indomethacin) first-line; physiotherapy (mandatory); anti-TNF (infliximab, adalimumab, certolizumab) — for NSAID-refractory; anti-IL-17 (secukinumab); no role for sulfasalazine in axial disease</li>
+    </ul>
+
+    <h4>Reactive Arthritis (Formerly Reiter's Syndrome)</h4>
+    <div class="ans-def"><strong>Definition:</strong> Aseptic inflammatory arthritis occurring 1–4 weeks after a genitourinary (Chlamydia trachomatis) or gastrointestinal (Salmonella, Shigella, Yersinia, Campylobacter) infection, in genetically susceptible (HLA-B27) individuals.</div>
+    <p><strong>Classic Triad:</strong> Arthritis + Urethritis/Cervicitis + Conjunctivitis ("Can't see, can't pee, can't climb a tree")</p>
+    <p><strong>Additional features:</strong> Mouth ulcers (painless), keratoderma blennorrhagica (hyperkeratotic lesions on soles), circinate balanitis, sacroiliitis</p>
+    <p><strong>Treatment:</strong> NSAIDs (first-line); treat infection if still active (doxycycline 100 mg BD × 3 months for chlamydia-triggered); sulfasalazine for chronic disease; anti-TNF for refractory</p>
+
+    <h4>Acute Gout Management</h4>
+    <div class="ans-def"><strong>Definition:</strong> Gout is a disorder of purine metabolism characterised by hyperuricaemia (&gt;7 mg/dL male, &gt;6 mg/dL female) and recurrent attacks of acute inflammatory arthritis, tophaceous deposits, and uric acid nephrolithiasis, due to MSU crystal deposition.</div>
+    <h4>Acute Attack Treatment</h4>
+    <ul>
+      <li><strong>NSAIDs:</strong> Indomethacin 50 mg TDS or Naproxen 500 mg BD — first-line if no contraindications; for 5–7 days</li>
+      <li><strong>Colchicine:</strong> 1 mg then 0.5 mg 1 hour later (low-dose regimen — equal efficacy, fewer GI side effects); use if NSAIDs contraindicated</li>
+      <li><strong>Steroids:</strong> Prednisolone 30–35 mg/day tapering over 5 days; or intra-articular triamcinolone — if NSAIDs + colchicine contraindicated (CKD, anticoagulation)</li>
+      <li><strong>Important:</strong> Do NOT start allopurinol during an acute attack — may prolong or worsen it</li>
+    </ul>
+    <h4>Long-term (Urate-lowering Therapy — start &gt;2 weeks after acute attack resolves)</h4>
+    <ul>
+      <li><strong>Allopurinol:</strong> Xanthine oxidase inhibitor; start 100 mg/day, titrate to target urate &lt;6 mg/dL (or &lt;5 for tophaceous); cover with colchicine/NSAIDs for first 3–6 months</li>
+      <li><strong>Febuxostat:</strong> Alternative to allopurinol; more potent; avoid in IHD/CVA</li>
+      <li><strong>Uricosuric drugs:</strong> Probenecid, Benzbromarone — increase renal urate excretion; avoid if GFR &lt;30 or urate nephrolithiasis</li>
+      <li><strong>Pegloticase:</strong> Recombinant uricase IV; for severe tophaceous gout refractory to other therapy</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- UNIT 5: HYPERTENSION -->
+<!-- ============================================================ -->
+<div id="htn" class="unit unit-htn">
+  <div class="unit-label">Unit 5 — Exam Favourite</div>
+  <h2>Hypertension</h2>
+</div>
+
+<div class="qcard">
+  <div class="qcard-header" onclick="toggle(this)">
+    <span class="q-badge badge-long">LONG ESSAY</span>
+    <h3>Discuss the diagnosis and treatment of Hypertensive Emergency; enumerate causes of secondary hypertension (3×)</h3>
+    <div class="qcard-toggle">▼</div>
+  </div>
+  <div class="qcard-body">
+    <div class="ans-def">
+      <strong>Hypertensive Emergency:</strong> Severely elevated BP (typically &gt;180/120 mmHg) with acute target organ damage (TOD) — requires immediate BP reduction (IV therapy).<br>
+      <strong>Hypertensive Urgency:</strong> Severely elevated BP without TOD — reduce BP over 24–48 hours with oral medications.
+    </div>
+
+    <h4>Types of Hypertensive Emergency (Target Organ Damage)</h4>
+    <table class="drug-table">
+      <tr><th>Organ</th><th>Manifestation</th></tr>
+      <tr><td>Brain</td><td>Hypertensive encephalopathy, Stroke (ischaemic/haemorrhagic), PRES</td></tr>
+      <tr><td>Heart</td><td>Acute LV failure/pulmonary oedema, Acute MI, Aortic dissection</td></tr>
+      <tr><td>Kidney</td><td>Acute kidney injury, Microangiopathic haemolytic anaemia</td></tr>
+      <tr><td>Eye</td><td>Papilloedema (grade IV), haemorrhages, exudates (Malignant hypertension)</td></tr>
+      <tr><td>Pregnancy</td><td>Pre-eclampsia/Eclampsia, HELLP syndrome</td></tr>
+    </table>
+
+    <h4>Management</h4>
+    <div class="scoring-tip">Key principle: Reduce MAP by no more than 25% in the first hour, then to 160/100 over 2–6h, then to normal over 24–48h (except aortic dissection and ischaemic stroke — different targets)</div>
+
+    <table class="drug-table">
+      <tr><th>Condition</th><th>Drug of Choice</th><th>Target/Notes</th></tr>
+      <tr class="highlight-row"><td>General HTE</td><td>IV Labetalol (α+β), IV Nicardipine</td><td>Reduce MAP 25% in 1st hour</td></tr>
+      <tr><td>Hypertensive encephalopathy</td><td>IV Labetalol, Nicardipine</td><td>Avoid nitroprusside (↑ ICP)</td></tr>
+      <tr><td>Acute pulmonary oedema</td><td>IV Furosemide + IV GTN/Nitroprusside</td><td>Diuresis + vasodilation</td></tr>
+      <tr><td>Acute MI</td><td>IV GTN + Beta-blocker</td><td>Avoid reflex tachycardia</td></tr>
+      <tr><td>Aortic dissection</td><td>IV Esmolol + Nitroprusside</td><td>Target SBP ≤120 mmHg in 20 min; ↓ HR to &lt;60</td></tr>
+      <tr><td>Ischaemic stroke</td><td>IV Labetalol</td><td>Treat only if &gt;220/120 (or &gt;185/110 if thrombolysis planned)</td></tr>
+      <tr><td>Eclampsia</td><td>IV MgSO₄ (seizure prophylaxis) + IV Labetalol/Hydralazine</td><td>Target &lt;160/110</td></tr>
+      <tr><td>Phaeochromocytoma</td><td>IV Phentolamine (alpha-blocker first)</td><td>Never give beta-blocker without alpha-blocker first</td></tr>
+    </table>
+
+    <h4>Causes of Secondary Hypertension</h4>
+    <div class="two-col">
+      <div class="col-box">
+        <h5>Renal (MC cause of 2° HTN)</h5>
+        <ul><li>Renovascular: Renal artery stenosis (atherosclerosis in elderly, fibromuscular dysplasia in young women)</li><li>Renal parenchymal: CKD, polycystic kidney disease, glomerulonephritis</li></ul>
+      </div>
+      <div class="col-box">
+        <h5>Endocrine</h5>
+        <ul><li>Primary aldosteronism (Conn's) — MC endocrine cause; hypokalaemia + HTN</li><li>Phaeochromocytoma (paroxysmal HTN + 5Ps: Pain, Palpitations, Perspiration, Pallor, Pressure)</li><li>Cushing's syndrome</li><li>Thyroid (hypo + hyper), Acromegaly</li></ul>
+      </div>
+    </div>
+    <ul>
+      <li><strong>Cardiovascular:</strong> Coarctation of aorta (arm BP &gt; leg BP; radio-femoral delay; rib notching)</li>
+      <li><strong>Drugs:</strong> OCP, NSAIDs, steroids, sympathomimetics, cocaine, liquorice</li>
+      <li><strong>Sleep apnoea</strong></li>
+    </ul>
+
+    <h4>Investigations for Secondary Hypertension in Young</h4>
+    <ul>
+      <li>Urine: Routine (protein, blood), spot ACR, culture</li>
+      <li>Blood: Serum electrolytes (↓K+ → aldosteronism), creatinine (renal), TSH, glucose</li>
+      <li>Renal USS ± Doppler for RAS</li>
+      <li>Plasma aldosterone:renin ratio (&gt;30) → screen for primary aldosteronism</li>
+      <li>24-hr urine metanephrines / plasma metanephrines → phaeochromocytoma</li>
+      <li>Echocardiogram (coarctation), overnight dexamethasone suppression (Cushing's)</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- UNIT 6: POISONING -->
+<!-- ============================================================ -->
+<div id="pois" class="unit unit-pois">
+  <div class="unit-label">Unit 6 — Almost Sure Question</div>
+  <h2>Poisoning, Envenomation &amp; Environmental Disorders</h2>
+</div>
+
+<div class="qcard">
+  <div class="qcard-header" onclick="toggle(this)">
+    <span class="q-badge badge-long">LONG ESSAY</span>
+    <h3>Write a note on clinical features and management of Organophosphorus Poisoning (4×) — ALMOST SURE QUESTION</h3>
+    <div class="qcard-toggle">▼</div>
+  </div>
+  <div class="qcard-body">
+    <div class="ans-def"><strong>Definition:</strong> OP compounds are irreversible inhibitors of acetylcholinesterase enzyme, causing accumulation of ACh at nerve synapses, producing cholinergic crisis.</div>
+    <h4>Common Examples</h4>
+    <p style="font-size:14px;">Malathion, parathion, chlorpyrifos (pesticides); nerve agents (Sarin, Tabun)</p>
+    <h4>Mechanism</h4>
+    <p style="font-size:14px;">OP + AChE → irreversible phosphorylation → ↑ ACh → overstimulation of muscarinic + nicotinic + CNS receptors → cholinergic toxidrome</p>
+
+    <h4>Clinical Features (DUMBBELS + Nicotinic + CNS)</h4>
+    <div class="two-col">
+      <div class="col-box">
+        <h5>Muscarinic (DUMBBELS)</h5>
+        <ul>
+          <li><strong>D</strong>efaecation, <strong>U</strong>rination</li>
+          <li><strong>M</strong>iosis (pinpoint pupils — characteristic)</li>
+          <li><strong>B</strong>ronchospasm, <strong>B</strong>radycardia</li>
+          <li><strong>E</strong>mesis, <strong>L</strong>acrimation</li>
+          <li><strong>S</strong>alivation, sweating</li>
+          <li>Bronchorrhoea (most dangerous)</li>
+        </ul>
+      </div>
+      <div class="col-box">
+        <h5>Nicotinic (NMJ, Sympathetic)</h5>
+        <ul>
+          <li>Muscle fasciculations (characteristic)</li>
+          <li>Muscle weakness → flaccid paralysis</li>
+          <li>Tachycardia (early)</li>
+          <li>Hypertension</li>
+          <li><strong>CNS:</strong> Anxiety, confusion, seizures, coma</li>
+          <li>Respiratory failure (MC cause of death)</li>
+        </ul>
+      </div>
+    </div>
+
+    <h4>Intermediate Syndrome</h4>
+    <p style="font-size:14px;">24–96 hours after poisoning; recurrence of weakness (proximal limb muscles, neck flexors, cranial nerves, respiratory muscles) after initial recovery; due to sustained AChE inhibition at NMJ</p>
+
+    <h4>Investigations</h4>
+    <ul>
+      <li><strong>Red cell (RBC) cholinesterase activity:</strong> Most specific — confirms diagnosis; activity &lt;50% of normal is significant</li>
+      <li><strong>Plasma pseudocholinesterase:</strong> Earlier indicator, more variable</li>
+      <li>ABG, electrolytes, ECG (QTc prolongation)</li>
+    </ul>
+
+    <h4>Management (ABC + Antidotes)</h4>
+    <div class="flowchart">
+      <span class="flow-box red">AIRWAY — secure, suction secretions; O₂; ventilate if needed</span><br>
+      <span class="flow-arrow">↓ Remove from exposure; remove clothing; wash skin (avoid contamination)</span><br>
+      <span class="flow-box gold">ATROPINE IV 1–4 mg every 5–10 min until DRYING of secretions (not pupil size)</span><br>
+      <span style="font-size:12px;display:block; margin: 0.3rem 0;">Endpoint: dry mouth/skin, HR &gt;80, clear lung fields (not miosis — misleading)</span>
+      <span class="flow-arrow">↓ Titrate: may need MASSIVE doses (50–100 mg)</span><br>
+      <span class="flow-box teal">PRALIDOXIME (2-PAM) IV 1–2g over 15–30 min → 0.5 g/hr infusion — reactivates AChE if given within 24–48h (before "ageing")</span><br>
+      <span class="flow-arrow">↓</span><br>
+      <span class="flow-box">Benzodiazepines (diazepam) for seizures; Gastric lavage if oral ingestion within 1h</span>
+    </div>
+    <p><strong>Note:</strong> Morphine, aminophylline, furosemide, phenothiazines are CONTRAINDICATED</p>
+
+    <h4>Common Poisons and Their Antidotes</h4>
+    <table class="drug-table">
+      <tr><th>Poison</th><th>Antidote</th></tr>
+      <tr><td>Organophosphate</td><td>Atropine + Pralidoxime</td></tr>
+      <tr><td>Paracetamol</td><td>N-Acetylcysteine (NAC)</td></tr>
+      <tr><td>Opioids</td><td>Naloxone</td></tr>
+      <tr><td>Benzodiazepines</td><td>Flumazenil</td></tr>
+      <tr><td>TCAs</td><td>Sodium bicarbonate (IV)</td></tr>
+      <tr><td>Iron</td><td>Desferrioxamine</td></tr>
+      <tr><td>Warfarin</td><td>Vitamin K + FFP</td></tr>
+      <tr><td>Methanol/Ethylene glycol</td><td>Fomepizole (or Ethanol)</td></tr>
+      <tr><td>Cyanide</td><td>Dicobalt edetate / Hydroxocobalamin / Sodium thiosulphate</td></tr>
+      <tr><td>Carbon monoxide</td><td>100% O₂ / Hyperbaric O₂</td></tr>
+      <tr><td>Snake venom</td><td>Anti-snake venom (polyvalent)</td></tr>
+    </table>
+  </div>
+</div>
+
+<div class="qcard">
+  <div class="qcard-header" onclick="toggle(this)">
+    <span class="q-badge badge-short">SHORT ESSAYS</span>
+    <h3>Paracetamol Poisoning (4×) | Snake Bite Management | Aluminium Phosphide Poisoning</h3>
+    <div class="qcard-toggle">▼</div>
+  </div>
+  <div class="qcard-body">
+    <h4>Paracetamol (Acetaminophen) Poisoning</h4>
+    <div class="ans-def"><strong>Mechanism:</strong> Normal therapeutic dose: conjugated by glucuronidation/sulphation. Overdose: excess NAPQI (N-acetyl-p-benzoquinone imine) formation via CYP2E1 → depletes glutathione → direct hepatotoxicity → centrilobular (zone 3) necrosis.</div>
+    <h4>Clinical Phases</h4>
+    <table class="drug-table">
+      <tr><th>Phase</th><th>Time</th><th>Features</th></tr>
+      <tr><td>I</td><td>0–24h</td><td>Nausea, vomiting, malaise; may be asymptomatic; NORMAL LFTs</td></tr>
+      <tr><td>II</td><td>24–72h</td><td>RUQ pain; rising LFTs (AST/ALT), bilirubin, PT</td></tr>
+      <tr><td>III</td><td>72–96h</td><td>Peak hepatotoxicity; fulminant hepatic failure; encephalopathy; renal failure</td></tr>
+      <tr><td>IV</td><td>4 days–2 weeks</td><td>Recovery (if survive) or death</td></tr>
+    </table>
+    <h4>Management</h4>
+    <ul>
+      <li><strong>Activated charcoal:</strong> If &lt;1 hour of ingestion; 50g oral</li>
+      <li><strong>N-Acetylcysteine (NAC) — antidote:</strong> Most effective within 8 hours; still beneficial up to 24h
+        <ul>
+          <li>IV: 150 mg/kg over 1h, then 50 mg/kg over 4h, then 100 mg/kg over 16h</li>
+          <li>Oral: 140 mg/kg loading, then 70 mg/kg 4-hourly × 17 doses</li>
+        </ul>
+      </li>
+      <li><strong>Rumack-Matthew nomogram:</strong> Guides treatment based on paracetamol level + time since ingestion</li>
+      <li><strong>Indications for liver transplant (King's College Criteria):</strong> pH &lt;7.3, PT &gt;100 sec + creatinine &gt;300 + grade 3–4 encephalopathy</li>
+    </ul>
+
+    <hr style="border:1px dashed var(--border); margin: 1.5rem 0;">
+
+    <h4>Management of Snake Bite</h4>
+    <p><strong>First Aid:</strong> Immobilise limb (pressure immobilisation for neurotoxic); do NOT tourniquet, incise, suck; transport to hospital urgently</p>
+    <p><strong>Viperidae (viper) — haemotoxic:</strong> Local necrosis, swelling, bleeding; coagulopathy (↑ PT, ↓ fibrinogen); 20-minute whole blood clotting test (20WBCT) for coagulopathy</p>
+    <p><strong>Elapidae (cobra, krait) — neurotoxic:</strong> Ptosis, ophthalmoplegia, bulbar palsy, respiratory paralysis; local signs minimal</p>
+    <p><strong>Anti-Snake Venom (ASV) — Indian polyvalent (covers 4 common species):</strong></p>
+    <ul>
+      <li><strong>Indications:</strong> Coagulopathy (20WBCT &gt;20 min), neurotoxicity, cardiovascular compromise, haematuria, systemic signs, rapid swelling crossing one joint</li>
+      <li><strong>Dose:</strong> 10 vials (haemotoxic) or 10–20 vials (neurotoxic) IV slowly; repeat if symptoms persist</li>
+      <li><strong>Atropine + neostigmine:</strong> For neurotoxic (anticholinesterase for post-synaptic neurotoxins — cobra)</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- UNIT 7: NUTRITION -->
+<!-- ============================================================ -->
+<div id="nutr" class="unit unit-nutr">
+  <div class="unit-label">Unit 7</div>
+  <h2>Nutrition (Including Obesity)</h2>
+</div>
+
+<div class="qcard">
+  <div class="qcard-header" onclick="toggle(this)">
+    <span class="q-badge badge-short">SHORT ESSAYS</span>
+    <h3>Niacin Deficiency (5× — Most repeated in Paper 1!) | Vitamin D Deficiency (3×) | Scurvy (2×) | Thiamine Deficiency</h3>
+    <div class="qcard-toggle">▼</div>
+  </div>
+  <div class="qcard-body">
+    <h4>Niacin (Vitamin B₃) Deficiency — Pellagra</h4>
+    <div class="ans-def"><strong>Definition:</strong> Pellagra is a nutritional deficiency disease caused by deficiency of niacin (Vitamin B₃) or its precursor tryptophan, characterised by the classic triad of "3 Ds" — Dermatitis, Diarrhoea, Dementia (and a 4th D: Death if untreated).</div>
+    <h4>Aetiology</h4>
+    <ul>
+      <li>Primary: Maize-based diet (low tryptophan + niacin); alcoholism; poverty</li>
+      <li>Secondary: Malabsorption, Isoniazid (blocks tryptophan→niacin), Hartnup disease (tryptophan malabsorption), Carcinoid syndrome (tryptophan diverted to 5-HT)</li>
+    </ul>
+    <h4>Pathophysiology</h4>
+    <p style="font-size:14px;">Niacin → NAD+ / NADP+ (coenzymes in oxidative phosphorylation, DNA repair, fatty acid synthesis) → deficiency → cellular energy failure → affects rapidly dividing cells (skin, GIT, CNS)</p>
+    <h4>Clinical Features (3 Ds)</h4>
+    <ul>
+      <li><strong>Dermatitis (most visible):</strong> Casal's necklace (symmetric, photosensitive dermatitis around neck); hyperpigmented, scaly, thickened rash on sun-exposed areas; glove/boot distribution on hands/feet; "crazy pavement" appearance</li>
+      <li><strong>Diarrhoea:</strong> Watery, sometimes bloody; glossitis, angular stomatitis, bright red "beefy tongue"</li>
+      <li><strong>Dementia:</strong> Anxiety, depression, cognitive decline, psychosis, encephalopathy; peripheral neuropathy</li>
+    </ul>
+    <h4>Investigations</h4>
+    <ul><li>Urine N-methylnicotinamide (↓) — specific marker</li><li>Urine 2-pyridone: N-methylnicotinamide ratio &lt;1 (confirmatory)</li></ul>
+    <h4>Treatment</h4>
+    <ul>
+      <li><strong>Nicotinamide (Niacinamide) 100–300 mg/day</strong> orally in divided doses (preferred over niacin — no flushing)</li>
+      <li>High-protein diet with adequate tryptophan</li>
+      <li>B-complex supplementation (often multiple B vitamin deficiencies coexist)</li>
+      <li>Sun protection during dermatitis phase</li>
+    </ul>
+
+    <hr style="border:1px dashed var(--border); margin: 1.5rem 0;">
+
+    <h4>Vitamin D Deficiency</h4>
+    <div class="ans-def"><strong>Sources:</strong> Sunlight (80%), diet (fish, eggs, fortified foods); synthesised as cholecalciferol (D₃) in skin, hydroxylated in liver (25-OH-D₃) then kidney (1,25-OH₂D₃ = Calcitriol — active form)</div>
+    <h4>Causes</h4>
+    <ul><li>Inadequate sunlight exposure, dark skin, veiling</li><li>Malabsorption (coeliac, IBD, cholestatic liver disease)</li><li>Chronic kidney disease (↓ 1-α hydroxylase)</li><li>Liver disease, drugs (phenytoin, rifampicin)</li></ul>
+    <h4>Clinical Features</h4>
+    <ul>
+      <li><strong>Children (Rickets):</strong> Craniotabes, frontal bossing, rachitic rosary (costochondral beading), Harrison's sulcus, bow legs/knock knees, delayed dentition, tetany</li>
+      <li><strong>Adults (Osteomalacia):</strong> Bone pain and tenderness (especially pelvis, spine, ribs); proximal myopathy; fatigue; Looser's zones (pseudofractures) on X-ray</li>
+      <li><strong>All ages:</strong> Hypocalcaemia (tetany, seizures), secondary hyperparathyroidism</li>
+    </ul>
+    <h4>Investigations</h4>
+    <ul><li>25-OH Vitamin D: Deficiency &lt;20 ng/mL; insufficiency 20–30 ng/mL; optimal &gt;30 ng/mL</li><li>↓ Ca²⁺, ↓ PO₄, ↑ ALP, ↑ PTH</li><li>X-ray: Rickets — cupping/fraying of metaphyses; Osteomalacia — Looser zones</li></ul>
+    <h4>Treatment</h4>
+    <ul><li>Cholecalciferol (D₃) 1000–4000 IU/day orally (loading: 50,000 IU weekly × 8 weeks for severe deficiency)</li><li>Calcitriol: For CKD (can't hydroxylate)</li><li>Adequate calcium intake (1–1.5 g/day)</li></ul>
+
+    <hr style="border:1px dashed var(--border); margin: 1.5rem 0;">
+
+    <h4>Scurvy (Vitamin C Deficiency)</h4>
+    <div class="ans-def"><strong>Vitamin C (Ascorbic acid)</strong> is essential for collagen synthesis (hydroxylation of proline/lysine), iron absorption, antioxidant function, and immune function.</div>
+    <ul>
+      <li><strong>At-risk groups:</strong> Elderly, alcoholics, elderly on tea-and-toast diet, smokers</li>
+      <li><strong>Clinical features:</strong> Perifollicular petechiae and haemorrhages, corkscrew hairs, gingival swelling and bleeding (highly specific), perifollicular purpura, poor wound healing, anaemia, Woody oedema (limbs), "Frog-leg" posture in infants (pain on movement), Scurvy line (calcified epiphysis) on X-ray</li>
+      <li><strong>Treatment:</strong> Vitamin C 500–1000 mg/day orally; response within days (bleeding stops); dietary citrus fruits, vegetables</li>
+    </ul>
+
+    <hr style="border:1px dashed var(--border); margin: 1.5rem 0;">
+
+    <h4>Thiamine (Vitamin B₁) Deficiency</h4>
+    <ul>
+      <li><strong>Aetiology:</strong> Alcoholism (MC), malabsorption, high-carb diet, dialysis</li>
+      <li><strong>Beriberi:</strong>
+        <ul>
+          <li><em>Dry beriberi:</em> Peripheral neuropathy (stocking-glove), ↓ deep tendon reflexes, muscle wasting</li>
+          <li><em>Wet beriberi:</em> High-output heart failure, peripheral oedema, raised JVP, dilated cardiomyopathy</li>
+          <li><em>Infantile beriberi:</em> Cardiac failure in breastfed infants of thiamine-deficient mothers</li>
+        </ul>
+      </li>
+      <li><strong>Wernicke's Encephalopathy:</strong> Triad — Confusion, Ophthalmoplegia (lateral gaze palsy, nystagmus), Ataxia</li>
+      <li><strong>Korsakoff's Psychosis:</strong> Anterograde amnesia, confabulation (irreversible)</li>
+      <li><strong>Treatment:</strong> IV Thiamine 100–500 mg TDS (give BEFORE glucose in alcoholics); oral maintenance</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- UNIT 8: ELECTROLYTES -->
+<!-- ============================================================ -->
+<div id="elec" class="unit unit-elec">
+  <div class="unit-label">Unit 8</div>
+  <h2>Fluid, Electrolyte &amp; Acid-Base Disorders</h2>
+</div>
+
+<div class="qcard">
+  <div class="qcard-header" onclick="toggle(this)">
+    <span class="q-badge badge-short">SHORT ESSAYS</span>
+    <h3>Management of Hyperkalemia (serum K⁺ = 6.8 mEq/L) (3×) | Calcium Homeostasis + Hypercalcaemia (3×) | Metabolic Acidosis (2×) | Tetany | Hyponatraemia</h3>
+    <div class="qcard-toggle">▼</div>
+  </div>
+  <div class="qcard-body">
+    <h4>Management of Severe Hyperkalemia (K⁺ = 6.8 mEq/L)</h4>
+    <div class="scoring-tip">Structure as: Stabilise membrane → Shift K⁺ into cells → Remove K⁺ from body</div>
+    <div class="flowchart">
+      <span class="flow-box red">STEP 1: Stabilise cardiac membrane</span><br>
+      <span style="font-size:12px;">IV Calcium gluconate 10% — 10 mL over 2–5 min; Onset: 1–3 min; Duration: 30–60 min<br>Does NOT lower K⁺; prevents cardiac arrhythmias (monitor ECG: peaked T waves, wide QRS, sine wave)</span>
+      <br><span class="flow-arrow">↓ Simultaneously</span>
+      <br><span class="flow-box gold">STEP 2: Shift K⁺ intracellularly</span><br>
+      <span style="font-size:12px;">Insulin 10 U + 50 mL 50% Dextrose IV (onset 15–30 min; lasts 4–6h)<br>Salbutamol nebulised 10–20 mg (onset 30 min; beta-2 agonist)<br>Sodium bicarbonate 50–100 mEq IV (if metabolic acidosis present)</span>
+      <br><span class="flow-arrow">↓ Simultaneously</span>
+      <br><span class="flow-box teal">STEP 3: Remove K⁺ from body (definitive)</span><br>
+      <span style="font-size:12px;">Furosemide 40–80 mg IV (renal excretion)<br>Patiromer / Sodium zirconium cyclosilicate (ZS-9) — oral K⁺ binders<br>Calcium resonium 15g oral/PR (older binder)<br>Haemodialysis — most effective; for severe/refractory</span>
+    </div>
+
+    <h4>ECG Changes in Hyperkalemia</h4>
+    <p style="font-size:14px;">Peaked T waves (K⁺ 5.5–6.5) → Prolonged PR, wide QRS (K⁺ 6.5–7) → Sine wave pattern (K⁺ &gt;7) → VF/asystole</p>
+
+    <hr style="border:1px dashed var(--border); margin: 1.5rem 0;">
+
+    <h4>Calcium Homeostasis and Treatment of Hypercalcaemia</h4>
+    <p style="font-size:14px;"><strong>Regulation:</strong> PTH (↑ bone resorption, ↑ renal Ca²⁺ reabsorption, ↑ 1α-hydroxylase → ↑ calcitriol), Vitamin D (↑ gut absorption), Calcitonin (↓ bone resorption)</p>
+    <p><strong>Normal serum Ca²⁺:</strong> 8.5–10.5 mg/dL (2.1–2.6 mmol/L); Correct for albumin: corrected Ca²⁺ = measured Ca²⁺ + 0.8 × (4 – albumin g/dL)</p>
+    <h4>Causes of Hypercalcaemia</h4>
+    <div class="two-col">
+      <div class="col-box">
+        <h5>PTH-mediated (↑ PTH)</h5>
+        <ul><li>Primary hyperparathyroidism (MC cause — adenoma 80%)</li><li>Tertiary hyperparathyroidism (CKD)</li><li>Familial hypocalciuric hypercalcaemia</li></ul>
+      </div>
+      <div class="col-box">
+        <h5>Non-PTH-mediated (↓ PTH)</h5>
+        <ul><li>Malignancy — MC cause of hypercalcaemia in hospitalised patients (PTHrP, osteolytic mets)</li><li>Sarcoidosis (↑ calcitriol by macrophages)</li><li>Vitamin D toxicity</li><li>Milk-alkali syndrome, thiazides, immobilisation</li></ul>
+      </div>
+    </div>
+    <h4>Clinical Features of Hypercalcaemia (Bones, Stones, Groans, Psychic Moans)</h4>
+    <ul><li><strong>Bones:</strong> Bone pain, subperiosteal resorption, osteitis fibrosa cystica (primary HPT)</li><li><strong>Stones:</strong> Nephrolithiasis, nephrocalcinosis, polyuria/polydipsia</li><li><strong>Groans:</strong> Constipation, nausea, vomiting, peptic ulcers (↑ gastrin), pancreatitis</li><li><strong>Psychic moans:</strong> Depression, cognitive dysfunction, coma (severe)</li><li><strong>Cardiac:</strong> Short QT, bradycardia, hypertension</li></ul>
+    <h4>Treatment of Hypercalcaemia (Ca²⁺ &gt;3 mmol/L or symptomatic)</h4>
+    <ul>
+      <li><strong>IV Normal Saline (2–4 L over 24h):</strong> First-line — volume expansion → ↑ renal Ca²⁺ excretion</li>
+      <li><strong>IV Bisphosphonates (Zoledronic acid 4mg IV or Pamidronate 60–90mg IV):</strong> Onset 48–72h; DOC for malignancy-associated hypercalcaemia; ↓ bone resorption</li>
+      <li><strong>Calcitonin (4–8 IU/kg SC/IM):</strong> Rapid onset (4–6h); tachyphylaxis develops; useful bridge</li>
+      <li><strong>Denosumab:</strong> RANK-L inhibitor; for bisphosphonate-refractory cases</li>
+      <li><strong>Corticosteroids:</strong> For granulomatous disease (sarcoidosis), vitamin D toxicity, lymphoma</li>
+      <li><strong>Dialysis:</strong> Life-threatening hypercalcaemia with renal failure</li>
+    </ul>
+
+    <hr style="border:1px dashed var(--border); margin: 1.5rem 0;">
+
+    <h4>Metabolic Acidosis</h4>
+    <div class="ans-def"><strong>Definition:</strong> Primary decrease in serum bicarbonate (HCO₃⁻ &lt;22 mEq/L) with compensatory hyperventilation (↓ PaCO₂), resulting in acidaemia (pH &lt;7.35).</div>
+    <h4>Classification by Anion Gap (AG = Na⁺ − (Cl⁻ + HCO₃⁻); Normal: 8–12 mEq/L)</h4>
+    <div class="two-col">
+      <div class="col-box">
+        <h5>High AG Metabolic Acidosis (MUDPILES)</h5>
+        <ul>
+          <li><strong>M</strong>ethanol</li>
+          <li><strong>U</strong>raemia (CKD)</li>
+          <li><strong>D</strong>KA / starvation ketosis</li>
+          <li><strong>P</strong>ropylene glycol</li>
+          <li><strong>I</strong>soniazid/Iron</li>
+          <li><strong>L</strong>actic acidosis (MC — Type A: tissue hypoxia; Type B: metformin)</li>
+          <li><strong>E</strong>thylene glycol</li>
+          <li><strong>S</strong>alicylates</li>
+        </ul>
+      </div>
+      <div class="col-box">
+        <h5>Normal AG (Hyperchloraemic) Acidosis</h5>
+        <ul>
+          <li>Diarrhoea (MC cause)</li>
+          <li>Renal tubular acidosis (RTA)</li>
+          <li>Post-obstructive nephropathy</li>
+          <li>Ureteral diversion (ileal conduit)</li>
+          <li>Early CKD, acetazolamide</li>
+          <li>Saline infusion (large volumes)</li>
+        </ul>
+      </div>
+    </div>
+    <p><strong>Treatment:</strong> Treat underlying cause; NaHCO₃ IV for pH &lt;7.1 or bicarbonate &lt;10 mEq/L; target pH &gt;7.2</p>
+
+    <hr style="border:1px dashed var(--border); margin: 1.5rem 0;">
+
+    <h4>Tetany</h4>
+    <div class="ans-def"><strong>Definition:</strong> Tetany is a syndrome of involuntary muscle contractions caused by increased neuromuscular excitability, usually due to hypocalcaemia or alkalosis.</div>
+    <p><strong>Causes:</strong> Hypocalcaemia (↓ Ca²⁺), Alkalosis (↓ ionised Ca²⁺ due to ↑ Ca²⁺-albumin binding), Hypomagnesaemia (↓ PTH secretion), Hypokalaemia</p>
+    <h4>Clinical Features</h4>
+    <ul>
+      <li>Paresthesias (perioral, fingertips), muscle cramps</li>
+      <li>Carpopedal spasm — wrist flexion, MCP flexion, finger extension ("obstetrician's hand")</li>
+      <li>Laryngospasm (life-threatening), bronchospasm, seizures</li>
+      <li><strong>Trousseau's sign:</strong> Carpal spasm after 3-min BP cuff inflation to above systolic (more sensitive)</li>
+      <li><strong>Chvostek's sign:</strong> Facial twitching on tapping facial nerve anterior to ear (less specific)</li>
+    </ul>
+    <p><strong>Treatment:</strong> Acute: IV Calcium gluconate 10% — 10 mL over 10 min, then infusion; Maintenance: Oral calcium + Vitamin D (calcitriol)</p>
+
+    <hr style="border:1px dashed var(--border); margin: 1.5rem 0;">
+
+    <h4>Causes and Treatment of Hyponatremia</h4>
+    <div class="ans-def"><strong>Definition:</strong> Serum Na⁺ &lt;135 mEq/L. Severe: &lt;120 mEq/L (symptomatic).</div>
+    <h4>Classification by Volume Status</h4>
+    <ul>
+      <li><strong>Hypovolaemic (↓ Total Body Na⁺):</strong> GI losses (diarrhoea, vomiting), renal losses (diuretics, Addison's, salt-wasting nephropathy)</li>
+      <li><strong>Euvolaemic (Normal TBNa⁺):</strong> SIADH (MC cause of hyponatraemia), hypothyroidism, psychogenic polydipsia, drugs (SSRIs, carbamazepine, oxytocin)</li>
+      <li><strong>Hypervolaemic (↑ TBNa⁺):</strong> CCF, cirrhosis, nephrotic syndrome (dilutional hyponatraemia)</li>
+    </ul>
+    <h4>SIADH Criteria (Schwartz-Bartter)</h4>
+    <ul><li>Hyponatraemia with low plasma osmolality (&lt;275 mOsm/kg)</li><li>Urine osmolality &gt;100 mOsm/kg (inappropriately concentrated)</li><li>Urinary Na⁺ &gt;20 mEq/L</li><li>Normal thyroid, adrenal, renal function; euvolaemic</li></ul>
+    <h4>Treatment</h4>
+    <ul>
+      <li><strong>Hypovolaemic:</strong> IV Normal Saline 0.9%</li>
+      <li><strong>Euvolaemic/SIADH:</strong> Fluid restriction (500–1000 mL/day) first-line; Demeclocycline; Vaptans (Tolvaptan — V2 receptor antagonist)</li>
+      <li><strong>Hypervolaemic:</strong> Fluid restriction, treat underlying cause; loop diuretics</li>
+      <li><strong>Severe/symptomatic (seizures, coma):</strong> 3% Hypertonic saline — raise Na⁺ by 1–2 mEq/L/hr until symptoms resolve; NEVER exceed 10–12 mEq/L/day to avoid osmotic demyelination syndrome (central pontine myelinolysis)</li>
+    </ul>
+  </div>
+</div>
+
+</div><!-- end container -->
+
+<div style="background: var(--navy); color: rgba(255,255,255,0.6); text-align:center; padding: 1.5rem; font-size: 13px; font-family: 'JetBrains Mono', monospace; letter-spacing: 0.03em;">
+  RGHS MBBS · Medicine Paper 1 Answer Guide · Based on Harrison's 20e &amp; Davidson's 23e · For University Examination Use
+</div>
+
+<script>
+function toggle(header) {
+  const card = header.parentElement;
+  card.classList.toggle('open');
+}
+// Open first card by default - already done in HTML
+</script>
+</body>
+</html>
